@@ -1,1 +1,1 @@
-Beschreibung NSPanel
+Beschreibung NSPanel!
