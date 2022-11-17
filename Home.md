@@ -1,1 +1,1 @@
-Welcome to the NSPanel_HA_Blueprint wiki!
+Welcome to the NSPanel_HA_Blueprint wiki
