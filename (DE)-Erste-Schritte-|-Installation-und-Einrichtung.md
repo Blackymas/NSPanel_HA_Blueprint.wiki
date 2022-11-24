@@ -13,6 +13,8 @@
 
 2. [Step by Step Einrichtung und Konfiguration](https://github.com/Blackymas/NSPanel_HA_Blueprint/wiki/(DE)-Erste-Schritte-%7C-Installation-und-Einrichtung#step-by-step-konfiguration-und-einrichtung-von-esphome-und-blueprint) 
 
+1. [Version "nspanel-lovelace-ui" von joBr99 wurde vorher installiert](https://github.com/Blackymas/NSPanel_HA_Blueprint/wiki/(DE)-Erste-Schritte-%7C-Installation-und-Einrichtung#version-nspanel-lovelace-ui-von-jobr99-wurde-vorher-installiert)
+
 ***
 
 
