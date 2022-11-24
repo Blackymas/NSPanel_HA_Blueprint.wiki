@@ -1,6 +1,6 @@
 ### Thank you for your interest in my version for the NSPanel. 
 
-Here you can find a short navigation to the most important documentation.
+Here you can find a short navigation to the most important documentations.
 
 > If you like my version for the NSPanel I would be happy if you share my Github link.
 > I would be very happy about a follow and a feedback and it helps that other people can find my project faster ;)
