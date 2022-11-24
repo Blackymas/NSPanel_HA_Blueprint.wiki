@@ -11,7 +11,7 @@
 
 1. [Kurz Version der Einrichtung ](https://github.com/Blackymas/NSPanel_HA_Blueprint/wiki/(DE)-Erste-Schritte-%7C-Installation-und-Einrichtung#kurz-version-der-einrichtung-von-esphome-und-blueprint) (für alle die bereits mit ESPhome Erfahrung haben)
 
-2. Step by Step Einrichtung (für alle die neu im Thema ESPhome sind oder noch keine Erfahrungen gesammelt haben)
+2. [Step by Step Einrichtung und Konfiguration](https://github.com/Blackymas/NSPanel_HA_Blueprint/wiki/(DE)-Erste-Schritte-%7C-Installation-und-Einrichtung#step-by-step-konfiguration-und-einrichtung-von-esphome-und-blueprint) (für alle die neu im Thema ESPhome sind oder noch keine Erfahrungen gesammelt haben)
 
 
 ***
