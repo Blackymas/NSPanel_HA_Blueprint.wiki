@@ -48,7 +48,7 @@
 > _**WICHTIG!**_ im Block _**"CHANGE ME"**_ müssen alle Werte _**(device_name, wifi_ssid, wifi_password, ota_password)**_ in den _**" "**_ durch deine eigenen Werte ersetzt werden. Es ist hier auch möglich mit _**"!secret"**_ zu arbeiten
 
 
-> _**ACHTUNG!**_ es dürfen bei _**"device_name"**_ max. 15 Zeichen _**[a-z] und [0-9]**_ verwendet werden und alles müssen _**"Kleinbuchstaben"**_ sein. Weiterhin sind Zeichen wie _**[-],  [Sonderzeichen] und [LEERZEICHEN]**_ verboten und führen zu Problemen mit dem Blueprint.
+> _**ACHTUNG!**_ es dürfen bei _**"device_name"**_ max. 15 Zeichen _**[a-z] und [0-9]**_ verwendet werden und alles müssen _**"Kleinbuchstaben"**_ sein. Weiterhin sind Zeichen wie _**[-],  [Sonderzeichen] und [LEERZEICHEN]**_ verboten und führen zu Problemen mit dem Blueprint. Beispiel: _**nspanel_blackymas**_
 
 &nbsp;
 ### CODE:
@@ -92,7 +92,7 @@ packages:
 
 8. Nun kannst du über das Blueprint dein NSPanel konfigurieren. Dazu gehe auf _**Einstellungen --> Automatisierungen & Szenen --> Vorlagen --> NSPanel Configuration --> AUTOMATISIERUNG ERSTELLEN**_ und starte mit der Einrichtung vom NSPanel.
 
-> **HINWEIS!** Trage im Blueprint im Feld _**"ESPHOME Node Name"**_ exakt den selben Namen ein, den du in der _**"ESPHome Datei"**_ vergeben hast.
+> **HINWEIS!** Trage im Blueprint im Feld _**"ESPHOME Node Name"**_ exakt den selben Namen ein, den du in der _**"ESPHome Datei"**_ vergeben hast. Beispiel: _**nspanel_blackymas**_
 
 
 
