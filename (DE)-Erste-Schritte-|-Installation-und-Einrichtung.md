@@ -9,16 +9,16 @@
 
 ## Inhalt:
 
-1. [Kurz Version der Einrichtung ](https://github.com/Blackymas/NSPanel_HA_Blueprint/wiki/(DE)-Erste-Schritte-%7C-Installation-und-Einrichtung#kurz-version-der-einrichtung-von-esphome-und-blueprint) (für alle die bereits mit ESPhome Erfahrung haben)
+1. [Kurz Version der Einrichtung ](https://github.com/Blackymas/NSPanel_HA_Blueprint/wiki/(DE)-Erste-Schritte-%7C-Installation-und-Einrichtung#kurz-version-der-einrichtung-von-esphome-und-blueprint) 
 
-2. [Step by Step Einrichtung und Konfiguration](https://github.com/Blackymas/NSPanel_HA_Blueprint/wiki/(DE)-Erste-Schritte-%7C-Installation-und-Einrichtung#step-by-step-konfiguration-und-einrichtung-von-esphome-und-blueprint) (für alle die neu im Thema ESPhome sind oder noch keine Erfahrungen gesammelt haben)
-
+2. [Step by Step Einrichtung und Konfiguration](https://github.com/Blackymas/NSPanel_HA_Blueprint/wiki/(DE)-Erste-Schritte-%7C-Installation-und-Einrichtung#step-by-step-konfiguration-und-einrichtung-von-esphome-und-blueprint) 
 
 ***
 
 
 
 ## Kurz Version der Einrichtung von Esphome und Blueprint
+> _**(für alle die bereits mit ESPhome und Home Assistant viel Erfahrung haben)**_
 
 1. Als erstes muss das Blueprint installiert werden. Dazu nutze bitte folgenden Link
 
@@ -72,4 +72,5 @@ packages:
 
 
 ##  Step by Step Konfiguration und Einrichtung von ESPhome und Blueprint
+> _**(für alle die neu im Thema ESPhome sind oder noch keine Erfahrungen gesammelt haben)**_
 
