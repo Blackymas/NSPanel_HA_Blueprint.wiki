@@ -9,7 +9,7 @@
 
 ## Inhalt:
 
-1. Kurze Version der Einrichtung (für alle die bereits mit ESPhome Erfahrung haben)
+1. [Kurz Version der Einrichtung ](https://github.com/Blackymas/NSPanel_HA_Blueprint/wiki/(DE)-Erste-Schritte-%7C-Installation-und-Einrichtung#kurz-version-der-einrichtung-von-esphome-und-blueprint) (für alle die bereits mit ESPhome Erfahrung haben)
 
 2. Step by Step Einrichtung (für alle die neu im Thema ESPhome sind oder noch keine Erfahrungen gesammelt haben)
 
@@ -67,4 +67,9 @@ packages:
 8. Nun kannst du über das Blueprint dein NSPanel konfigurieren. Dazu gehe auf _**Einstellungen --> Automatisierungen & Szenen --> Vorlagen --> NSpanel Configuration --> AUTOMATISIERUNG ERSTELLEN**_ und starte mit der Einrichtung vom NSPanel.
 
 > **HINWEIS!** Trage im Feld _**"ESPHOME Node Name"**_ exact den selben Namen ein, den du in der _**" ESPHome Datei**_ vergeben hast.
+
+
+
+
+##  Step by Step Konfiguration und Einrichtung von ESPhome und Blueprint
 
