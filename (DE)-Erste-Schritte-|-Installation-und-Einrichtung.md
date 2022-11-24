@@ -12,12 +12,9 @@
 
 1. [Kurz Version der Einrichtung ](https://github.com/Blackymas/NSPanel_HA_Blueprint/wiki/(DE)-Erste-Schritte-%7C-Installation-und-Einrichtung#kurz-version-der-einrichtung-von-esphome-und-blueprint) 
 
-> Es ist auch möglich den Code aus der Datei _**nspnael_blueprint.yaml**_ zu kopieren und in HA einzufügen.
-> Hinweise dazu findest du unter [Using Automation Blueprints](https://www.home-assistant.io/docs/automation/using_blueprints/) und [Automation blueprint tutorial](https://www.home-assistant.io/docs/blueprint/tutorial/#create-the-blueprint-file)
-
 2. [Step by Step Einrichtung und Konfiguration](https://github.com/Blackymas/NSPanel_HA_Blueprint/wiki/(DE)-Erste-Schritte-%7C-Installation-und-Einrichtung#step-by-step-konfiguration-und-einrichtung-von-esphome-und-blueprint) 
 
-1. [Version "nspanel-lovelace-ui" von joBr99 wurde vorher installiert](https://github.com/Blackymas/NSPanel_HA_Blueprint/wiki/(DE)-Erste-Schritte-%7C-Installation-und-Einrichtung#version-nspanel-lovelace-ui-von-jobr99-wurde-vorher-installiert)
+3. [Version "nspanel-lovelace-ui" von joBr99 wurde vorher installiert](https://github.com/Blackymas/NSPanel_HA_Blueprint/wiki/(DE)-Erste-Schritte-%7C-Installation-und-Einrichtung#version-nspanel-lovelace-ui-von-jobr99-wurde-vorher-installiert)
 &nbsp;  
 &nbsp;  
 ***
@@ -32,12 +29,17 @@
 
 [![Open your Home Assistant instance and show the blueprint import dialog with a specific blueprint pre-filled.](https://my.home-assistant.io/badges/blueprint_import.svg)](https://my.home-assistant.io/redirect/blueprint_import/?blueprint_url=https%3A%2F%2Fgithub.com%2FBlackymas%2FNSPanel_HA_Blueprint%2Fblob%2Fmain%2Fnspnael_blueprint.yaml)
 
+> Es ist auch möglich den Code aus der Datei _**"nspnael_blueprint.yaml"**_ zu kopieren und in HA einzufügen.
+> Hinweise dazu findest du unter [Using Automation Blueprints](https://www.home-assistant.io/docs/automation/using_blueprints/) und [Automation blueprint tutorial](https://www.home-assistant.io/docs/blueprint/tutorial/#create-the-blueprint-file)
+
 2. im nächsten Schritt muss eine neues ESP32 Device in ESPHome erstellt werden
 
 3. wenn das neue ESP32 Device erstellt wurde, muss folgender Code kopiert und eingesetzt werden. _**WICHTIG!**_ im Block _**"CHANGE ME"**_
 müssen alle Werte _**(device_name, wifi_ssid, wifi_password, ota_password)**_ in den _**" "**_ durch deine eigenen Werte ersetzt werden. Es ist hier auch möglich mit _**"!secret"**_ zu arbeiten
 
 > _**ACHTUNG!**_ es dürfen bei _**"device_name"**_ max. 15 Zeichen _**[a-z] und [0-9]**_ verwendet werden und alles müssen _**"Kleinbuchstaben"**_ sein. Weiterhin sind Zeichen wie _**[-],  [Sonderzeichen] und [LEERZEICHEN]**_ verboten und führen zu Problemen mit dem Blueprint.
+
+&nbsp;
 
 ```
 substitutions:
@@ -66,6 +68,8 @@ packages:
 
 ##### DO NOT CHANGE ANYTHING! #####
 ```
+
+&nbsp;
 
 4. Jetzt kann das NSPanel mit dem neuen ESPHome Code geflasht werden 
 
@@ -97,4 +101,3 @@ packages:
 
 ##  3. Version "nspanel-lovelace-ui" von joBr99 wurde vorher installiert
 > _**in der Version "nspanel-lovelace-ui" von joBr99 sind ein paar Besonderheiten eingebaut, die es nicht so einfach ermöglicht eine neue Version und TFT auf das NSPanel zu flashen. Da wir dieses Problem aber schon hatten, haben wir natürlich auch schon eine Lösung für euch ;)**_
-
