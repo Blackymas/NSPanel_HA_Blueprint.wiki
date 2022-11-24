@@ -3,23 +3,26 @@
 ## In diesem Beitrag geht es um die erst Konfiguration. Hier werden alle wichtigen Schritten zur Installation und Einrichtung von ESPHome und dem Blueprint beschrieben.
 
 
+&nbsp;
 > ### _**ACHTUNG! solltest du vorher bereits auf deinem NSPanel die Version "nspanel-lovelace-ui" von joBr99 eingerichtet haben, ist ein zwischen Schritt nötig - sonst ist es nicht möglich diese oder irgendeine andere Version zu installieren**_ 
 
   
-
-## Inhalt:
+&nbsp;
+# Inhalt:
 
 1. [Kurz Version der Einrichtung ](https://github.com/Blackymas/NSPanel_HA_Blueprint/wiki/(DE)-Erste-Schritte-%7C-Installation-und-Einrichtung#kurz-version-der-einrichtung-von-esphome-und-blueprint) 
 
 2. [Step by Step Einrichtung und Konfiguration](https://github.com/Blackymas/NSPanel_HA_Blueprint/wiki/(DE)-Erste-Schritte-%7C-Installation-und-Einrichtung#step-by-step-konfiguration-und-einrichtung-von-esphome-und-blueprint) 
 
 1. [Version "nspanel-lovelace-ui" von joBr99 wurde vorher installiert](https://github.com/Blackymas/NSPanel_HA_Blueprint/wiki/(DE)-Erste-Schritte-%7C-Installation-und-Einrichtung#version-nspanel-lovelace-ui-von-jobr99-wurde-vorher-installiert)
-
+&nbsp;  
+&nbsp;  
 ***
 
 
-
-## Kurz Version der Einrichtung von Esphome und Blueprint
+&nbsp;  
+&nbsp;  
+## 1. Kurz Version der Einrichtung von Esphome und Blueprint
 > _**(für alle die bereits mit ESPhome und Home Assistant viel Erfahrung haben)**_
 
 1. Als erstes muss das Blueprint installiert werden. Dazu nutze bitte folgenden Link
@@ -29,7 +32,10 @@
 2. im nächsten Schritt muss eine neues ESP32 Device in ESPHome erstellt werden
 
 3. wenn das neue ESP32 Device erstellt wurde, muss folgender Code kopiert und eingesetzt werden. _**WICHTIG!**_ im Block _**"CHANGE ME"**_
-müssen alle Werte in den _**" "**_ durch deine eigenen Werte ersetzt werden. Es ist hier auch möglich mit _**"!secret"**_ zu arbeiten
+müssen alle Werte _**(device_name, wifi_ssid, wifi_password, ota_password)**_ in den _**" "**_ durch deine eigenen Werte ersetzt werden. Es ist hier auch möglich mit _**"!secret"**_ zu arbeiten
+
+> _**ACHTUNG!**_ es dürfen bei _**"device_name"**_ max. 15 Zeichen _**[a-z] und [0-9]**_ verwendet werden und alles müssen _**"Kleinbuchstaben"**_ sein. Weiterhin sind Zeichen wie _**[-],  [Sonderzeichen] und [LEERZEICHEN]**_ verboten und führen zu Problemen mit dem Blueprint.
+
 ```
 substitutions:
 
@@ -58,9 +64,9 @@ packages:
 ##### DO NOT CHANGE ANYTHING! #####
 ```
 
-4. Jetzt kann das NSPanel mit dem neuen ESPHome Code geflachst werden 
+4. Jetzt kann das NSPanel mit dem neuen ESPHome Code geflasht werden 
 
-5. Nachdem das NSPanel fertig geflachst wurde, kannst du unter _**Einstellungen --> Geräte & Dienste --> Integration hinzufügen**_ dein neues Gerät hinzufügen und fertig einrichten
+5. Nachdem das NSPanel fertig geflasht wurde, kannst du unter _**Einstellungen --> Geräte & Dienste --> Integration hinzufügen**_ dein neues Gerät hinzufügen und fertig einrichten
 
 6. im letzten Schritt muss nun nur noch das TFT hochgeladen werden. Dazu öffne die Einstellung, des gerade neu angelegten Gerätes und suche unter _**Konfiguration**_ nach dem Punkt _**Update TFT display**_ und klicke auf den Schalter. Jetzt wird aus Github das aktuelle TFT File gerade und auf dein NSPanel hochgeladen. _**ACHTUNG!**_ diese Vorgang kann einen Moment dauern
 
@@ -73,7 +79,7 @@ packages:
 
 
 
-##  Step by Step Konfiguration und Einrichtung von ESPhome und Blueprint
+##  2. Step by Step Konfiguration und Einrichtung von ESPhome und Blueprint
 > _**(für alle die neu im Thema ESPhome sind oder noch keine Erfahrungen gesammelt haben)**_
 
 
@@ -86,6 +92,6 @@ packages:
 
 
 
-##  Version "nspanel-lovelace-ui" von joBr99 wurde vorher installiert
+##  3. Version "nspanel-lovelace-ui" von joBr99 wurde vorher installiert
 > _**in der Version "nspanel-lovelace-ui" von joBr99 sind ein paar Besonderheiten eingebaut, die es nicht so einfach ermöglicht eine neue Version und TFT auf das NSPanel zu flashen. Da wir dieses Problem aber schon hatten, haben wir natürlich auch schon eine Lösung für euch ;)**_
 
