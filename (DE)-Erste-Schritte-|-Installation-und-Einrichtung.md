@@ -6,8 +6,14 @@
 &nbsp;
 > ### _**ACHTUNG! solltest du vorher bereits auf deinem NSPanel die Version "nspanel-lovelace-ui" von joBr99 eingerichtet haben, ist ein zwischen Schritt nötig - sonst ist es nicht möglich diese oder irgendeine andere Version zu installieren**_ 
 
-  
-&nbsp;
+&nbsp;  
+&nbsp;  
+
+***
+
+&nbsp;  
+&nbsp;  
+
 # Inhalt:
 
 1. [Kurz Version der Einrichtung ](https://github.com/Blackymas/NSPanel_HA_Blueprint/wiki/(DE)-Erste-Schritte-%7C-Installation-und-Einrichtung#kurz-version-der-einrichtung-von-esphome-und-blueprint) 
@@ -15,13 +21,15 @@
 2. [Step by Step Einrichtung und Konfiguration](https://github.com/Blackymas/NSPanel_HA_Blueprint/wiki/(DE)-Erste-Schritte-%7C-Installation-und-Einrichtung#step-by-step-konfiguration-und-einrichtung-von-esphome-und-blueprint) 
 
 3. [Version "nspanel-lovelace-ui" von joBr99 wurde vorher installiert](https://github.com/Blackymas/NSPanel_HA_Blueprint/wiki/(DE)-Erste-Schritte-%7C-Installation-und-Einrichtung#version-nspanel-lovelace-ui-von-jobr99-wurde-vorher-installiert)
+
 &nbsp;  
 &nbsp;  
+
 ***
 
+&nbsp;  
+&nbsp;  
 
-&nbsp;  
-&nbsp;  
 ## 1. Kurz Version der Einrichtung von Esphome und Blueprint
 > _**(für alle die bereits mit ESPhome und Home Assistant viel Erfahrung haben)**_
 
@@ -87,6 +95,9 @@ packages:
 
 &nbsp;  
 &nbsp;  
+
+***
+
 &nbsp;  
 &nbsp;  
 ##  2. Step by Step Konfiguration und Einrichtung von ESPhome und Blueprint
@@ -103,6 +114,9 @@ packages:
 
 &nbsp;  
 &nbsp;  
+
+***
+
 &nbsp;  
 &nbsp;  
 ##  3. Version "nspanel-lovelace-ui" von joBr99 wurde vorher installiert
