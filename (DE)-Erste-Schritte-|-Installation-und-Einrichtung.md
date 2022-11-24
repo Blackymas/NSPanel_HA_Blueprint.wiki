@@ -16,9 +16,11 @@
 
 1. [Kurz Version der Einrichtung ](https://github.com/Blackymas/NSPanel_HA_Blueprint/wiki/(DE)-Erste-Schritte-%7C-Installation-und-Einrichtung#1-kurz-version-der-einrichtung-von-esphome-und-blueprint) 
 
-2. [Step by Step Einrichtung und Konfiguration](https://github.com/Blackymas/NSPanel_HA_Blueprint/wiki/(DE)-Erste-Schritte-%7C-Installation-und-Einrichtung#2-step-by-step-konfiguration-und-einrichtung-von-esphome-und-blueprint) 
+2. [Version "nspanel-lovelace-ui" von joBr99 wurde vorher installiert](https://github.com/Blackymas/NSPanel_HA_Blueprint/wiki/(DE)-Erste-Schritte-%7C-Installation-und-Einrichtung#2-version-nspanel-lovelace-ui-von-jobr99-wurde-vorher-installiert)
 
-3. [Version "nspanel-lovelace-ui" von joBr99 wurde vorher installiert](https://github.com/Blackymas/NSPanel_HA_Blueprint/wiki/(DE)-Erste-Schritte-%7C-Installation-und-Einrichtung#3-version-nspanel-lovelace-ui-von-jobr99-wurde-vorher-installiert)
+3. [Advance Modus für ESPHome und HA Profis](https://github.com/Blackymas/NSPanel_HA_Blueprint/wiki/%28DE%29-Erste-Schritte-%7C-Installation-und-Einrichtung/_edit#3-advanced-configuration-für-alle-esphome-und-home-assistant-profis)
+
+4. [Step by Step Einrichtung und Konfiguration](https://github.com/Blackymas/NSPanel_HA_Blueprint/wiki/(DE)-Erste-Schritte-%7C-Installation-und-Einrichtung#4-step-by-step-konfiguration-und-einrichtung-von-esphome-und-blueprint) 
 
 &nbsp;  
 
@@ -97,12 +99,8 @@ packages:
 
 &nbsp;  
 &nbsp;  
-##  2. Step by Step Konfiguration und Einrichtung von ESPhome und Blueprint
-> _**(für alle die neu im Thema ESPhome sind oder noch keine Erfahrungen gesammelt haben)**_
-
-
-
-
+##  2. Version "nspanel-lovelace-ui" von joBr99 wurde vorher installiert
+> _**in der Version "nspanel-lovelace-ui" von joBr99 sind ein paar Besonderheiten eingebaut, die es nicht so einfach ermöglicht eine neue Version und TFT auf das NSPanel zu flashen. Da wir dieses Problem aber schon hatten, haben wir natürlich auch schon eine Lösung für euch ;)**_
 
 
 
@@ -116,5 +114,20 @@ packages:
 
 &nbsp;  
 &nbsp;  
-##  3. Version "nspanel-lovelace-ui" von joBr99 wurde vorher installiert
-> _**in der Version "nspanel-lovelace-ui" von joBr99 sind ein paar Besonderheiten eingebaut, die es nicht so einfach ermöglicht eine neue Version und TFT auf das NSPanel zu flashen. Da wir dieses Problem aber schon hatten, haben wir natürlich auch schon eine Lösung für euch ;)**_
+##  3. Advanced configuration für alle ESPHome und Home Assistant Profis
+> _**ACHTUNG!**_ Wer diesen Modus benutzt, sollte wissen was er tut. Wir geben hier keinen Support!
+
+
+
+
+
+
+&nbsp;  
+&nbsp;  
+
+***
+
+&nbsp;  
+&nbsp;  
+##  2. Step by Step Konfiguration und Einrichtung von ESPhome und Blueprint
+> _**(für alle die neu im Thema ESPhome sind oder noch keine Erfahrungen gesammelt haben)**_
