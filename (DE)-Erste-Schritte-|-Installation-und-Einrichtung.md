@@ -1,1 +1,70 @@
 # (DE) Erste Schritte - Installation und Einrichtung
+
+## In diesem Beitrag geht es um die erst Konfiguration. Hier werden alle wichtigen Schritten zur Installation und Einrichtung von ESPHome und dem Blueprint beschrieben.
+
+
+> ### _**ACHTUNG! solltest du vorher bereits auf deinem NSPanel die Version "nspanel-lovelace-ui" von joBr99 eingerichtet haben, ist ein zwischen Schritt nötig - sonst ist es nicht möglich diese oder irgendeine andere Version zu installieren**_ 
+
+  
+
+## Inhalt:
+
+1. Kurze Version der Einrichtung (für alle die bereits mit ESPhome Erfahrung haben)
+
+2. Step by Step Einrichtung (für alle die neu im Thema ESPhome sind oder noch keine Erfahrungen gesammelt haben)
+
+
+***
+
+
+
+## Kurz Version der Einrichtung von Esphome und Blueprint
+
+1. Als erstes muss das Blueprint installiert werden. Dazu nutze bitte folgenden Link
+
+[![Open your Home Assistant instance and show the blueprint import dialog with a specific blueprint pre-filled.](https://my.home-assistant.io/badges/blueprint_import.svg)](https://my.home-assistant.io/redirect/blueprint_import/?blueprint_url=https%3A%2F%2Fgithub.com%2FBlackymas%2FNSPanel_HA_Blueprint%2Fblob%2Fmain%2Fnspnael_blueprint.yaml)
+
+2. im nächsten Schritt muss eine neues ESP32 Device in ESPHome erstellt werden
+
+3. wenn das neue ESP32 Device erstellt wurde, muss folgender Code kopiert und eingesetzt werden. _**WICHTIG!**_ im Block _**"CHANGE ME"**_
+müssen alle Werte in den _**" "**_ durch deine eigenen Werte ersetzt werden. Es ist hier auch möglich mit _**"!secret"**_ zu arbeiten
+```
+substitutions:
+
+###### CHANGE ME ######
+
+  device_name: "YOUR NSPANEL_NAME" 
+  wifi_ssid: "YOUR WIFI SSID"
+  wifi_password: "YOUR WIFI PASSWORD"
+  ota_password: "YOUR WIFI PASSWORD"
+
+##### CHANGE ME #####
+
+
+
+##### DO NOT CHANGE ANYTHING! #####
+
+  nextion_update_url: "https://raw.githubusercontent.com/Blackymas/NSPanel_HA_Blueprint/main/nspanel.tft"
+packages:
+  ##### download esphome code from Github
+  remote_package:
+    url: https://github.com/Blackymas/NSPanel_HA_Blueprint
+    ref: main
+    files: [nspanel_esphome.yaml]
+    refresh: 300s
+
+##### DO NOT CHANGE ANYTHING! #####
+```
+
+4. Jetzt kann das NSPanel mit dem neuen ESPHome Code geflachst werden 
+
+5. Nachdem das NSPanel fertig geflachst wurde, kannst du unter _**Einstellungen --> Geräte & Dienste --> Integration hinzufügen**_ dein neues Gerät hinzufügen und fertig einrichten
+
+6. im letzten Schritt muss nun nur noch das TFT hochgeladen werden. Dazu öffne die Einstellung, des gerade neu angelegten Gerätes und suche unter _**Konfiguration**_ nach dem Punkt _**Update TFT display**_ und klicke auf den Schalter. Jetzt wird aus Github das aktuelle TFT File gerade und auf dein NSPanel hochgeladen. _**ACHTUNG!**_ diese Vorgang kann einen Moment dauern
+
+7. jetzt ist die Einrichtung vom ESPHome und dem NSPanel abgeschlossen.
+
+8. Nun kannst du über das Blueprint dein NSPanel konfigurieren. Dazu gehe auf _**Einstellungen --> Automatisierungen & Szenen --> Vorlagen --> NSpanel Configuration --> AUTOMATISIERUNG ERSTELLEN**_ und starte mit der Einrichtung vom NSPanel.
+
+> **HINWEIS!** Trage im Feld _**"ESPHOME Node Name"**_ exact den selben Namen ein, den du in der _**" ESPHome Datei**_ vergeben hast.
+
