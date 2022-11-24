@@ -15,9 +15,9 @@ Here you can find a short navigation to the most important documentations.
 
 ## DE
 
-[(DE) Blueprint | Einrichtung und Erklärung vom Blueprint](https://github.com/Blackymas/NSPanel_HA_Blueprint/wiki/(DE)-Blueprint-%7C-Einrichtung-und-Erkl%C3%A4rung-vom-Blueprint)
-
 [(DE) Erste Schritte | Installation und Einrichtung](https://github.com/Blackymas/NSPanel_HA_Blueprint/wiki/(DE)-Erste-Schritte-%7C-Installation-und-Einrichtung)
+
+[(DE) Blueprint | Einrichtung und Erklärung vom Blueprint](https://github.com/Blackymas/NSPanel_HA_Blueprint/wiki/(DE)-Blueprint-%7C-Einrichtung-und-Erkl%C3%A4rung-vom-Blueprint)
 
 [(DE) HowTo | Alle wichtigen Dinge die man wissen sollte](https://github.com/Blackymas/NSPanel_HA_Blueprint/wiki/(DE)-HowTo-%7C-Alle-wichtigen-Dinge-die-man-wissen-sollte)
 
@@ -31,9 +31,9 @@ Here you can find a short navigation to the most important documentations.
 
 ## EN
 
-[(EN) Blueprint | Setup and explanation of the Blueprint (coming soon)](https://github.com/Blackymas/NSPanel_HA_Blueprint/wiki/(DE)-Blueprint-%7C-Einrichtung-und-Erkl%C3%A4rung-vom-Blueprint)
-
 [(EN) First Steps | Installation and Setup (coming soon)](https://github.com/Blackymas/NSPanel_HA_Blueprint/wiki/(DE)-Erste-Schritte-%7C-Installation-und-Einrichtung)
+
+[(EN) Blueprint | Setup and explanation of the Blueprint (coming soon)](https://github.com/Blackymas/NSPanel_HA_Blueprint/wiki/(DE)-Blueprint-%7C-Einrichtung-und-Erkl%C3%A4rung-vom-Blueprint)
 
 [(EN) HowTo | All important things you should know (coming soon)](https://github.com/Blackymas/NSPanel_HA_Blueprint/wiki/(DE)-HowTo-%7C-Alle-wichtigen-Dinge-die-man-wissen-sollte)
 
