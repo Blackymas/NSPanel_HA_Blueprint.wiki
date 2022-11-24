@@ -80,7 +80,7 @@ packages:
 
 5. Nachdem das NSPanel fertig geflasht wurde, kannst du unter _**Einstellungen --> Geräte & Dienste --> Integration hinzufügen**_ dein neues Gerät hinzufügen und fertig einrichten
 
-6. im letzten Schritt muss nun nur noch das TFT hochgeladen werden. Dazu öffne in der Integration ESPHome dein neues Device und aktiviere unter _**Konfiguration**_ dem Punkt _**Update TFT display**_. Jetzt wird aus Github das aktuelle TFT File gerade und auf dein NSPanel hochgeladen. _**ACHTUNG!**_ diese Vorgang kann einen Moment dauern
+6. im letzten Schritt muss nun nur noch das TFT hochgeladen werden. Dazu öffne in der Integration ESPHome dein neues Device und aktiviere unter _**"Konfiguration"**_ dem Punkt _**"Update TFT display"**_. Jetzt wird aus Github das aktuelle TFT File geladen und auf dein NSPanel hochgeladen. _**ACHTUNG!**_ diese Vorgang kann einen Moment dauern
 
 7. jetzt ist die Einrichtung vom ESPHome und dem NSPanel abgeschlossen.
 
