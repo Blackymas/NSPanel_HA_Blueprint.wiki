@@ -74,3 +74,16 @@ packages:
 ##  Step by Step Konfiguration und Einrichtung von ESPhome und Blueprint
 > _**(für alle die neu im Thema ESPhome sind oder noch keine Erfahrungen gesammelt haben)**_
 
+
+
+
+
+
+
+
+
+
+
+##  Version "nspanel-lovelace-ui" von joBr99 wurde vorher installiert
+> _**in der Version "nspanel-lovelace-ui" von joBr99 sind ein paar Besonderheiten eingebaut, die es nicht so einfach ermöglicht eine neue Version und TFT auf das NSPanel zu flashen. Da wir dieses Problem aber schon hatten, haben wir natürlich auch schon eine Lösung für euch ;)**_
+
