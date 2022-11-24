@@ -18,7 +18,7 @@
 
 2. [Version "nspanel-lovelace-ui" von joBr99 wurde vorher installiert](https://github.com/Blackymas/NSPanel_HA_Blueprint/wiki/(DE)-Erste-Schritte-%7C-Installation-und-Einrichtung#2-version-nspanel-lovelace-ui-von-jobr99-wurde-vorher-installiert)
 
-3. [Advance Modus für ESPHome und HA Profis](https://github.com/Blackymas/NSPanel_HA_Blueprint/wiki/%28DE%29-Erste-Schritte-%7C-Installation-und-Einrichtung/_edit#3-advanced-configuration-für-alle-esphome-und-home-assistant-profis)
+3. [Advance Modus für ESPHome und HA Profis](https://github.com/Blackymas/NSPanel_HA_Blueprint/wiki/(DE)-Erste-Schritte-%7C-Installation-und-Einrichtung#3-advanced-configuration-für-alle-esphome-und-home-assistant-profis)
 
 4. [Step by Step Einrichtung und Konfiguration](https://github.com/Blackymas/NSPanel_HA_Blueprint/wiki/(DE)-Erste-Schritte-%7C-Installation-und-Einrichtung#4-step-by-step-konfiguration-und-einrichtung-von-esphome-und-blueprint) 
 
@@ -129,5 +129,5 @@ packages:
 
 &nbsp;  
 &nbsp;  
-##  2. Step by Step Konfiguration und Einrichtung von ESPhome und Blueprint
+##  4. Step by Step Konfiguration und Einrichtung von ESPhome und Blueprint
 > _**(für alle die neu im Thema ESPhome sind oder noch keine Erfahrungen gesammelt haben)**_
