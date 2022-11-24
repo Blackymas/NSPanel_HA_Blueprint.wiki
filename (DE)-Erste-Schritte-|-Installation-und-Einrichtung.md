@@ -11,9 +11,7 @@
 
 ***
 
-&nbsp;  
-&nbsp;  
-
+&nbsp;   
 # Inhalt:
 
 1. [Kurz Version der Einrichtung ](https://github.com/Blackymas/NSPanel_HA_Blueprint/wiki/(DE)-Erste-Schritte-%7C-Installation-und-Einrichtung#1-kurz-version-der-einrichtung-von-esphome-und-blueprint) 
@@ -22,7 +20,6 @@
 
 3. [Version "nspanel-lovelace-ui" von joBr99 wurde vorher installiert](https://github.com/Blackymas/NSPanel_HA_Blueprint/wiki/(DE)-Erste-Schritte-%7C-Installation-und-Einrichtung#3-version-nspanel-lovelace-ui-von-jobr99-wurde-vorher-installiert)
 
-&nbsp;  
 &nbsp;  
 
 ***
@@ -83,11 +80,11 @@ packages:
 
 5. Nachdem das NSPanel fertig geflasht wurde, kannst du unter _**Einstellungen --> Geräte & Dienste --> Integration hinzufügen**_ dein neues Gerät hinzufügen und fertig einrichten
 
-6. im letzten Schritt muss nun nur noch das TFT hochgeladen werden. Dazu öffne die Einstellung, des gerade neu angelegten Gerätes und suche unter _**Konfiguration**_ nach dem Punkt _**Update TFT display**_ und klicke auf den Schalter. Jetzt wird aus Github das aktuelle TFT File gerade und auf dein NSPanel hochgeladen. _**ACHTUNG!**_ diese Vorgang kann einen Moment dauern
+6. im letzten Schritt muss nun nur noch das TFT hochgeladen werden. Dazu öffne in der Integration ESPHome dein neues Device und aktiviere unter _**Konfiguration**_ dem Punkt _**Update TFT display**_. Jetzt wird aus Github das aktuelle TFT File gerade und auf dein NSPanel hochgeladen. _**ACHTUNG!**_ diese Vorgang kann einen Moment dauern
 
 7. jetzt ist die Einrichtung vom ESPHome und dem NSPanel abgeschlossen.
 
-8. Nun kannst du über das Blueprint dein NSPanel konfigurieren. Dazu gehe auf _**Einstellungen --> Automatisierungen & Szenen --> Vorlagen --> NSpanel Configuration --> AUTOMATISIERUNG ERSTELLEN**_ und starte mit der Einrichtung vom NSPanel.
+8. Nun kannst du über das Blueprint dein NSPanel konfigurieren. Dazu gehe auf _**Einstellungen --> Automatisierungen & Szenen --> Vorlagen --> NSPanel Configuration --> AUTOMATISIERUNG ERSTELLEN**_ und starte mit der Einrichtung vom NSPanel.
 
 > **HINWEIS!** Trage im Blueprint im Feld _**"ESPHOME Node Name"**_ exact den selben Namen ein, den du in der _**"ESPHome Datei"**_ vergeben hast.
 
