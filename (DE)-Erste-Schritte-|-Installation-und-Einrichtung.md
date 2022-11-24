@@ -121,7 +121,7 @@ packages:
 ##  3. Advanced configuration für alle ESPHome und Home Assistant Profis
 
 * Blueprint Datei _**"nspnael_blueprint.yaml"**_ kann auch manuell installiert werden
-* ESPHome Datei_**"nspanel_esphome.yaml"**_ kann auch manuell installiert werden. Dadurch können weiter _**"Advanced"**_ Konfigurationen aktiviert oder hinzugefügt werden.
+* ESPHome Datei_**"nspanel_esphome.yaml"**_ kann auch manuell installiert werden. Dadurch können weitere _**"Advanced"**_ Konfigurationen aktiviert oder hinzugefügt werden.
 * Außerdem ist es möglich das TFT File _**"nspanel.tft"**_ selbst gehostet und hochgeladen werden. Das ganze kann auch mit einem _**"Folder Watcher"**_ kombiniert werden
 * zusätzlich stellen wir die HMI Datei _**"nspanel.HMI"**_ für den Nextion Editor zur Verfügung, um Grafiken und Programmierung bei bedarf anpassen zu können
 
