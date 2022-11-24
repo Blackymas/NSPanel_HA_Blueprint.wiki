@@ -90,7 +90,7 @@ packages:
 
 8. Nun kannst du über das Blueprint dein NSPanel konfigurieren. Dazu gehe auf _**Einstellungen --> Automatisierungen & Szenen --> Vorlagen --> NSPanel Configuration --> AUTOMATISIERUNG ERSTELLEN**_ und starte mit der Einrichtung vom NSPanel.
 
-> **HINWEIS!** Trage im Blueprint im Feld _**"ESPHOME Node Name"**_ exact den selben Namen ein, den du in der _**"ESPHome Datei"**_ vergeben hast.
+> **HINWEIS!** Trage im Blueprint im Feld _**"ESPHOME Node Name"**_ exakt den selben Namen ein, den du in der _**"ESPHome Datei"**_ vergeben hast.
 
 
 
