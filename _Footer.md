@@ -15,11 +15,14 @@ Nextion TFT File Folder:  Muss nur bei individueller Konfiguration angegeben wer
 Delay:  Durch unterschiedliche Qualität der WLAN Verbindung kann es vorkommen das die Menüs nicht vollständig geladen werden.
         In diesem Fall bitte den Delay in 5ms Schritten erhöhen und das laden der Seiten überprüfen.
 
-Synchronisation of all all values: Die Licht und Rolladen Seiten werden zücklisch aktualisiert (kann zum flackern führen)
+Synchronisation of all all values: Die Licht und Rolladen Seiten werden permanent aktualisiert (kann zum flackern führen)
 
-Synchronisation of all all Sliders: Die Licht und Rolladen Seiten werden zücklisch aktualisiert (kann zum flackern führen)
+Synchronisation of all all Sliders: Die Licht und Rolladen Seiten werden permanent aktualisiert (kann zum flackern führen)
 
-Weather Integration:
+Weather Integration:  Home Assistant eigene Wetter Daten oder das genauere AccuWeather kann ausgewählt werden 
+
+Name Weather:   Bei AccuWeather wird bei der Installation ein Name generiert dieser wir hier eingegeben.
+
 
 
 ![](https://user-images.githubusercontent.com/41958506/203655014-e6cae9df-aaf8-4537-8165-b8f44a177d3b.png)
