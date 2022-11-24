@@ -16,11 +16,11 @@
 
 # Inhalt:
 
-1. [Kurz Version der Einrichtung ](https://github.com/Blackymas/NSPanel_HA_Blueprint/wiki/(DE)-Erste-Schritte-%7C-Installation-und-Einrichtung#kurz-version-der-einrichtung-von-esphome-und-blueprint) 
+1. [Kurz Version der Einrichtung ](https://github.com/Blackymas/NSPanel_HA_Blueprint/wiki/(DE)-Erste-Schritte-%7C-Installation-und-Einrichtung#1-kurz-version-der-einrichtung-von-esphome-und-blueprint) 
 
-2. [Step by Step Einrichtung und Konfiguration](https://github.com/Blackymas/NSPanel_HA_Blueprint/wiki/(DE)-Erste-Schritte-%7C-Installation-und-Einrichtung#step-by-step-konfiguration-und-einrichtung-von-esphome-und-blueprint) 
+2. [Step by Step Einrichtung und Konfiguration](https://github.com/Blackymas/NSPanel_HA_Blueprint/wiki/(DE)-Erste-Schritte-%7C-Installation-und-Einrichtung#2-step-by-step-konfiguration-und-einrichtung-von-esphome-und-blueprint) 
 
-3. [Version "nspanel-lovelace-ui" von joBr99 wurde vorher installiert](https://github.com/Blackymas/NSPanel_HA_Blueprint/wiki/(DE)-Erste-Schritte-%7C-Installation-und-Einrichtung#version-nspanel-lovelace-ui-von-jobr99-wurde-vorher-installiert)
+3. [Version "nspanel-lovelace-ui" von joBr99 wurde vorher installiert](https://github.com/Blackymas/NSPanel_HA_Blueprint/wiki/(DE)-Erste-Schritte-%7C-Installation-und-Einrichtung#3-version-nspanel-lovelace-ui-von-jobr99-wurde-vorher-installiert)
 
 &nbsp;  
 &nbsp;  
