@@ -50,6 +50,7 @@
 > _**ACHTUNG!**_ es dürfen bei _**"device_name"**_ max. 15 Zeichen _**[a-z] und [0-9]**_ verwendet werden und alles müssen _**"Kleinbuchstaben"**_ sein. Weiterhin sind Zeichen wie _**[-],  [Sonderzeichen] und [LEERZEICHEN]**_ verboten und führen zu Problemen mit dem Blueprint.
 
 &nbsp;
+### CODE:
 ```
 substitutions:
 
