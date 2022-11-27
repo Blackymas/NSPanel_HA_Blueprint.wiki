@@ -4,7 +4,7 @@
 
 
 &nbsp;
-> ### _**ATTENTION! if you have already installed the version "nspanel-lovelace-ui" from joBr99 on your NSPanel, an intermediate step is necessary - otherwise it is not possible to install this or any other version**_. 
+> ### _**ATTENTION! if you have already installed the version "nspanel-lovelace-ui" from joBr99 on your NSPanel, an intermediate step is necessary - otherwise it is not possible to install this or any other version.**_ 
 
 &nbsp;
 > ### _**NOTE! All documentation are written in DE and then translated into EN. Since we are not EN native speakers, there may well be errors in translation or sentence structure. If something is wrong or unclear an "Issues" can be opened. If you want to help us, we are also looking for someone who would like to do the translation from DE to EN.**_ 
@@ -29,7 +29,7 @@
 &nbsp;  
 &nbsp;  
 
-## 1. Short version of the setup of Esphome and Blueprint.
+## 1. Short version of the setup of Esphome and Blueprint
 > _**(for those who already have experience with ESPhome and Home Assistant)**_
 
 1. First you have to install the Blueprint. For this please use the following link
