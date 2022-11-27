@@ -117,11 +117,11 @@ packages:
 
 ### Folgende Schritte sind notwendig:
 
-1. lade dir aus meinem Ordner _**custom_configuration**_ die Datei _**nspanel_blank.tft**_ herunter.
-2. lade nun die gerade heruntergeladen TFT Datei in den Ordner _**"www"**_ in Home Assistant hoch
-3. gehe jetzt zu dem Punkt _**Entiwcklerwerzeuge --> Dienste**_ und suche dort nach dem Dienst _**ESPHome: "DEVICE_NAME"_upload_tft**_
-4. unter Url musst du jetzt den Pfad zu deiner Datei _**nspanel_blank.tft**_ eingeben. Das könnte zum Beispiel so aussehen _**http://IP_HOME_ASSISTANT:8123/local/nspanel_blank.tft**_
-5. nun sollte die TFT Datei auf das nspanel gespielt werden. Es kann einen Moment dauern, bis es fertig ist
+1. lade dir aus dem Ordner _**custom_configuration**_ die Datei _**"nspanel_blank.tft"**_ herunter.
+2. lade nun die TFT Datei _**"nspanel_blank.tft"**_ in den Ordner _**"www"**_ in Home Assistant hoch
+3. gehe jetzt zu dem Punkt _**"Entiwcklerwerzeuge --> Dienste"**_ und suche dort nach dem Dienst _**"ESPHome: DEVICE_NAME_upload_tft"**_
+4. unter URL musst du jetzt den Pfad zu deiner Datei _**nspanel_blank.tft**_ eingeben. Das könnte zum Beispiel so aussehen _**"http://IP_HOME_ASSISTANT:8123/local/nspanel_blank.tft"**_
+5. nun sollte die TFT Datei auf das NSPanel gespielt werden. Es kann einen Moment dauern, bis es fertig ist
 6. sollte alles funktioniert haben, sollte auf dem NSPanel nur eine weiße Seite zu sehen sein
 7. jetzt kann mit der Einrichtung und Konfiguration meiner Version fortgesetzt werden. Dazu sie [Kurz Version der Einrichtung ](https://github.com/Blackymas/NSPanel_HA_Blueprint/wiki/(DE)-Erste-Schritte-%7C-Installation-und-Einrichtung#1-kurz-version-der-einrichtung-von-esphome-und-blueprint) 
 
