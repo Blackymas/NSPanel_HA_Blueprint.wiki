@@ -37,11 +37,47 @@
 * Probleme können auf DE oder EN erstellt werden.
 * beschreibe dein Problem so genau wie möglich.
 * schreibe bitte deine ESPHome und Home Assistant Version 
-* gehe bitte auf deine Automation und dann auf Yaml. Kopiere den kompletten Code und füge es dem Ticket bei
+* gehe bitte auf deine Automation und dann auf die "3 Punkte" und danach auf _**Als YAML bearbeiten**_. Kopiere den kompletten Code und füge es dem Ticket bei
 * Ein wichtiger "Helfer" beim lösen der Probleme ist der Trace einer Automation. Den Trace findest du unter _**Einstellungen --> Automatisierungen & Szenen --> deine NSPanel Automatisierung --> Traces (rechts oben)**_
 
 > TRACES! Bitte führe erneut aus, was nicht funktioniert und öffne danach sofort den Trace. Oft muss auch nach dem Reboot der trace geöffnet werden. Im Boot werden die meisten Dinge geladen.
 
-> WICHTIG! im Trace kannst du anhand der _**"Orangen"**_ Linien sehen welchen Weg die Automation gegangen ist. Bitte teile uns diesen Weg mit. Außerdem erstelle bitte davon ein oder mehrer Screenshots die du deinem Ticket hinzufügst.
+> WICHTIG! im Trace kannst du anhand der _**"Orangen"**_ Linien sehen welchen Weg die Automation gegangen ist. Bitte teile uns diesen Weg mit. Außerdem erstelle bitte davon ein oder mehrer Screenshots die du deinem Ticket hinzufügst. Besonders wichtig ist für uns wo die _**"Orangen"**_ Linie aufhört, denn meist ist dort auch das Problem
 
 > WICHTIG! Wenn du den Trace geöffnet hast, gibt es ganz oben die _**"Zeitstempel"**_. Es ist wichtig das du den richtigen Zeitstempel auswählst.
+
+
+### Beispiel Trace nach Reboot:
+![Bildschirmfoto 2022-11-27 um 14 54 58](https://user-images.githubusercontent.com/41958506/204139082-70d3a8d1-1c82-43cb-88f2-573f2e276a48.png)
+
+### Beispiel Automatisierungen Blueprint:
+```
+alias: YYXYYXYYX - NSPanel Configuration
+description: ""
+use_blueprint:
+  path: nspanel_configuration.yaml
+  input:
+    nspanel_name: nspanel_dev
+    language: DE
+    sync_value_ha: select_no
+    sync_slider_ha: select_no
+    weather: AccuWeather
+    accuweather: home_wetter
+    outdoortemp: sensor.terrasse_garage_motion_sensor_temperature
+    humidity: sensor.kinderzimmer_lea_temperatur_sensor_humidity
+    hotwatertemp: sensor.hotwater_temp
+    hotwatercharge: switch.charge
+    heatingsystemflame: binary_sensor.flamestatus
+    climate: climate.nspanel_buro
+    left_button_entity: light.haustur_spot_2
+    right_button_entity: light.haustur_spot_1
+    entity01: light.buro_sideboard
+    entity01_name: Sideboard
+    entity02: cover.kuche_rollo
+    entity02_name: Küche Rollo
+    entity03: switch.buro_dart_beleuchtung
+    entity03_name: Dart Licht
+    delay: 2
+    right_button_name: Test 1
+    left_button_name: Test 2
+```
