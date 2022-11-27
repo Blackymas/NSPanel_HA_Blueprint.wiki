@@ -1,6 +1,6 @@
 # (DE) Erste Schritte - Installation und Einrichtung
 
-## In diesem Beitrag geht es um die erst Konfiguration. Hier werden alle wichtigen Schritten zur Installation und Einrichtung von ESPHome und dem Blueprint beschrieben.
+## In diesem Beitrag geht es um die erst Konfiguration. Hier werden alle wichtigen Schritte zur Installation und Einrichtung von ESPHome und dem Blueprint beschrieben.
 
 
 &nbsp;
@@ -87,13 +87,13 @@ packages:
 4. Jetzt kann das NSPanel mit dem neuen ESPHome Code geflasht werden 
 > wie das NSPanel geflasht wird kannst du dir hier ansehen [HOW TO - Flash Sonoff NSPanel with ESPHome](https://www.youtube.com/watch?v=p-AK4o5jOSI)
 
-5. Nachdem das NSPanel fertig geflasht wurde, kannst du unter _**Einstellungen --> Geräte & Dienste --> Integration hinzufügen**_ dein neues Gerät hinzufügen und fertig einrichten
+5. Nachdem das NSPanel fertig geflasht wurde, kannst du unter _**"Einstellungen --> Geräte & Dienste --> Integration hinzufügen"**_ dein neues Gerät hinzufügen und fertig einrichten
 
-6. im letzten Schritt muss nun nur noch das TFT hochgeladen werden. Dazu öffne in der Integration ESPHome dein neues Device und aktiviere unter _**"Konfiguration"**_ den Punkt _**"Update TFT display"**_. Jetzt wird aus Github das aktuelle TFT File geladen und auf dein NSPanel hochgeladen. _**ACHTUNG!**_ diese Vorgang kann einen Moment dauern
+6. im letzten Schritt muss nun nur noch das TFT hochgeladen werden. Dazu öffne in der Integration ESPHome dein neues Device und aktiviere unter _**"Konfiguration"**_ den Punkt _**"Update TFT display"**_. Jetzt wird aus Github das aktuelle TFT File geladen und auf dein NSPanel hochgeladen. _**ACHTUNG!**_ dieser Vorgang kann einen Moment dauern
 
 7. jetzt ist die Einrichtung vom ESPHome und dem NSPanel abgeschlossen.
 
-8. Nun kannst du über das Blueprint dein NSPanel konfigurieren. Dazu gehe auf _**Einstellungen --> Automatisierungen & Szenen --> Vorlagen --> NSPanel Configuration --> AUTOMATISIERUNG ERSTELLEN**_ und starte mit der Einrichtung vom NSPanel.
+8. Nun kannst du über das Blueprint dein NSPanel konfigurieren. Dazu gehe auf _**"Einstellungen --> Automatisierungen & Szenen --> Vorlagen --> NSPanel Configuration --> AUTOMATISIERUNG ERSTELLEN"**_ und starte mit der Einrichtung vom NSPanel.
 
 > **HINWEIS!** Trage im Blueprint im Feld _**"ESPHOME Node Name"**_ exakt den selben Namen ein, den du in der _**"ESPHome Datei"**_ vergeben hast.
 
@@ -109,9 +109,9 @@ packages:
 &nbsp;  
 &nbsp;  
 ##  2. Version "nspanel-lovelace-ui" von joBr99 wurde vorher installiert
-> _**in der Version "nspanel-lovelace-ui" von joBr99 sind ein paar Besonderheiten eingebaut, die es nicht so einfach ermöglicht eine neue Version und TFT auf das NSPanel zu flashen. Da wir dieses Problem aber schon hatten, haben wir natürlich auch schon eine Lösung für euch ;)**_
+> _**in der Version "nspanel-lovelace-ui" von joBr99 sind ein paar Besonderheiten eingebaut, die es nicht so einfach ermöglichen eine neue Version und TFT auf das NSPanel zu flashen. Da wir dieses Problem aber schon hatten, haben wir natürlich auch schon eine Lösung für euch ;)**_
 
-### _**Es ist Notwendig eine "Leeres TFT" hochzuladen, solange "Lovelace ui" noch auf dem NSPanel installiert ist.**_
+### _**Es ist notwendig eine "Leeres TFT" Datei hochzuladen, solange "Lovelace ui" noch auf dem NSPanel installiert ist.**_
 
 > WICHTIG! Wenn du bereits das NSPanel mit meiner Version installiert hast, musst du zuerst wieder "Lovelace ui" vollständig installieren.
 
@@ -119,7 +119,7 @@ packages:
 
 1. lade dir aus dem Ordner _**custom_configuration**_ die Datei _**"nspanel_blank.tft"**_ herunter.
 2. lade nun die TFT Datei _**"nspanel_blank.tft"**_ in den Ordner _**"www"**_ in Home Assistant hoch
-3. gehe jetzt zu dem Punkt _**"Entiwcklerwerzeuge --> Dienste"**_ und suche dort nach dem Dienst
+3. gehe jetzt zu dem Punkt _**"Entwicklerwerzeuge --> Dienste"**_ und suche dort nach dem Dienst
 &nbsp;  
 _**"ESPHome: DEVICE_NAME_upload_tft"**_
 4. unter URL musst du jetzt den Pfad zu deiner Datei _**nspanel_blank.tft**_ eingeben. Das könnte zum Beispiel so aussehen _**"http://IP_HOME_ASSISTANT:8123/local/nspanel_blank.tft"**_
@@ -142,7 +142,7 @@ _**"ESPHome: DEVICE_NAME_upload_tft"**_
 
 * Blueprint Datei _**"nspnael_blueprint.yaml"**_ kann auch manuell installiert werden
 * ESPHome Datei_**"nspanel_esphome.yaml"**_ kann auch manuell installiert werden. Dadurch können weitere _**"Advanced"**_ Konfigurationen aktiviert oder hinzugefügt werden.
-* Außerdem ist es möglich das TFT File _**"nspanel.tft"**_ selbst gehostet und hochgeladen werden. Das ganze kann auch mit einem _**"Folder Watcher"**_ kombiniert werden
+* Außerdem ist es möglich das TFT File _**"nspanel.tft"**_ selbst gehostet und hochgeladen werden. Das Ganze kann auch mit einem _**"Folder Watcher"**_ kombiniert werden
 * zusätzlich stellen wir die HMI Datei _**"nspanel.HMI"**_ für den Nextion Editor zur Verfügung, um Grafiken und Programmierung bei bedarf anpassen zu können
 
 > _**ACHTUNG!**_ Wer diesen Modus benutzt, sollte wissen was er tut. Wir geben hier keinen Support!
