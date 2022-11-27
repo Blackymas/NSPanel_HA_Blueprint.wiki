@@ -119,7 +119,8 @@ packages:
 
 1. lade dir aus dem Ordner _**custom_configuration**_ die Datei _**"nspanel_blank.tft"**_ herunter.
 2. lade nun die TFT Datei _**"nspanel_blank.tft"**_ in den Ordner _**"www"**_ in Home Assistant hoch
-3. gehe jetzt zu dem Punkt _**"Entiwcklerwerzeuge --> Dienste"**_ und suche dort nach dem Dienst _**"ESPHome: DEVICE_NAME_upload_tft"**_
+3. gehe jetzt zu dem Punkt _**"Entiwcklerwerzeuge --> Dienste"**_ und suche dort nach dem Dienst 
+_**"ESPHome: DEVICE_NAME_upload_tft"**_
 4. unter URL musst du jetzt den Pfad zu deiner Datei _**nspanel_blank.tft**_ eingeben. Das könnte zum Beispiel so aussehen _**"http://IP_HOME_ASSISTANT:8123/local/nspanel_blank.tft"**_
 5. nun sollte die TFT Datei auf das NSPanel gespielt werden. Es kann einen Moment dauern, bis es fertig ist
 6. sollte alles funktioniert haben, sollte auf dem NSPanel nur eine weiße Seite zu sehen sein
