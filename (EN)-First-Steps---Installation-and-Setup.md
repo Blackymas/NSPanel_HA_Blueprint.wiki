@@ -14,10 +14,10 @@
 &nbsp;   
 # Content:
 
-1. 
-2. 
-3. 
-4. 
+1. [Short version of the setup of Esphome and Blueprint](https://github.com/Blackymas/NSPanel_HA_Blueprint/wiki/(EN)-First-Steps---Installation-and-Setup#1-short-version-of-the-setup-of-esphome-and-blueprint)
+2. [Version "nspanel-lovelace-ui" by joBr99 was previously installed](https://github.com/Blackymas/NSPanel_HA_Blueprint/wiki/(EN)-First-Steps---Installation-and-Setup#2-version-nspanel-lovelace-ui-by-jobr99-was-previously-installed)
+3. [Advanced configuration for all ESPHome and Home Assistant professionals](https://github.com/Blackymas/NSPanel_HA_Blueprint/wiki/(EN)-First-Steps---Installation-and-Setup#3-advanced-configuration-for-all-esphome-and-home-assistant-professionals)
+4. [Step by Step Configuration and setup of ESPHome and Blueprint](https://github.com/Blackymas/NSPanel_HA_Blueprint/wiki/(EN)-First-Steps---Installation-and-Setup#4-step-by-step-configuration-and-setup-of-esphome-and-blueprint)
 
 &nbsp;  
 
@@ -26,7 +26,7 @@
 &nbsp;  
 &nbsp;  
 
-## 1. short version of the setup of Esphome and Blueprint.
+## 1. Short version of the setup of Esphome and Blueprint.
 > _**(for those who already have experience with ESPhome and Home Assistant)**_
 
 1. First you have to install the Blueprint. For this please use the following link
