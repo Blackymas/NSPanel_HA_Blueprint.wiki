@@ -159,5 +159,5 @@ _**"ESPHome: DEVICE_NAME_upload_tft"**_  --> (esphome.device_name_upload_tft)
 
 &nbsp;  
 &nbsp;  
-##  4. Step by Step Konfiguration und Einrichtung von ESPhome und Blueprint
+##  4. Step by Step Konfiguration und Einrichtung von ESPHome und Blueprint
 > _**(für alle die neu im Thema ESPhome sind oder noch keine Erfahrungen gesammelt haben)**_
