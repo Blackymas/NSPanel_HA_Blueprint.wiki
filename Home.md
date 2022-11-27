@@ -31,7 +31,7 @@ Here you can find a short navigation to the most important documentations.
 
 ## EN
 
-[(EN) First Steps | Installation and Setup (coming soon)](https://github.com/Blackymas/NSPanel_HA_Blueprint/wiki/(DE)-Erste-Schritte-%7C-Installation-und-Einrichtung)
+[(EN) First Steps | Installation and Setup](https://github.com/Blackymas/NSPanel_HA_Blueprint/wiki/(EN)-First-Steps---Installation-and-Setup)
 
 [(EN) Blueprint | Setup and explanation of the Blueprint (coming soon)](https://github.com/Blackymas/NSPanel_HA_Blueprint/wiki/(DE)-Blueprint-%7C-Einrichtung-und-Erkl%C3%A4rung-vom-Blueprint)
 
