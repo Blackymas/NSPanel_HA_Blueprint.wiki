@@ -85,6 +85,7 @@ packages:
 &nbsp;
 
 4. Jetzt kann das NSPanel mit dem neuen ESPHome Code geflasht werden 
+> wie man das NSPanel geflasht wird kannst du dir hier ansehen [HOW TO - Flash Sonoff NSPanel with ESPHome](https://www.youtube.com/watch?v=p-AK4o5jOSI)
 
 5. Nachdem das NSPanel fertig geflasht wurde, kannst du unter _**Einstellungen --> Geräte & Dienste --> Integration hinzufügen**_ dein neues Gerät hinzufügen und fertig einrichten
 
