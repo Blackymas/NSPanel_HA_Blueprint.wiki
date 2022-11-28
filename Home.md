@@ -13,7 +13,7 @@ Here you can find a short navigation to the most important documentations.
 &nbsp; 
 &nbsp; 
 
-## DE
+## DE 🇩🇪
 
 [(DE) Erste Schritte | Installation und Einrichtung](https://github.com/Blackymas/NSPanel_HA_Blueprint/wiki/(DE)-Erste-Schritte-%7C-Installation-und-Einrichtung)
 
@@ -29,7 +29,7 @@ Here you can find a short navigation to the most important documentations.
 
 &nbsp;  
 
-## EN
+## EN 🇺🇸
 
 [(EN) First Steps | Installation and Setup](https://github.com/Blackymas/NSPanel_HA_Blueprint/wiki/(EN)-First-Steps---Installation-and-Setup)
 
