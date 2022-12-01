@@ -3,10 +3,7 @@
 
 ## In diesem Beitrag geht es um die Einstellungen in der Blueprint Automatisierung. 
 
-&nbsp;  
-&nbsp;  
 
-***
 
 &nbsp;   
 Die Blueprint Automation ist das zentrale Steuerelement dieser Lösung für den NS Panel.
