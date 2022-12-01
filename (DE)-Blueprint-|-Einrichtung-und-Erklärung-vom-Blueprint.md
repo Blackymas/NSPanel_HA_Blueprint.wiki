@@ -1,7 +1,7 @@
 # (DE) Blueprint | Einrichtung und Erklärung vom Blueprint
 
 
-## In diesem Beitrag geht es um die Einstellungen in der Blueprint Automatisierung. Hier werden alle wichtigen Eingabeparameter beschrieben.
+## In diesem Beitrag geht es um die Einstellungen in der Blueprint Automatisierung. 
 
 &nbsp;  
 &nbsp;  
@@ -9,8 +9,6 @@
 ***
 
 &nbsp;   
-## Diese Lösung ist für das Sonoff NSPanel, wenn Du als Hausautomatisierungssystem den Home Assistant verwendest. 
-Die Firmware des NS Panel wird überschrieben mit der ESP Home Software.
 Die Blueprint Automation ist das zentrale Steuerelement dieser Lösung für den NS Panel.
 &nbsp; 
 Hier wird jetzt kurz jeder Punkt des Bluepanel kurz erklärt - die Bedienung ist eigentlich selbsterklärend,
