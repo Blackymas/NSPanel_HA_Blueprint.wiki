@@ -59,9 +59,7 @@ Hier wird jetzt kurz jeder Punkt des Bluepanel kurz erklärt - die Bedienung ist
 
 19. Name Right Button Switch: Name wird über den Button angezeigt(Top Seite)
 &nbsp;  
-&nbsp;  
 
-***
 
 ##Button 1-32
 
@@ -71,5 +69,9 @@ Es können Entitäten mit der Eigenschaft Cover, Light, Switch und Input Boolean
 Beim betätigen der Button wird automatisch die richtige Setting Seite aufgerufen.
 Ein Name für das Button kann angegeben werden.
 &nbsp; 
+&nbsp;  
+
+***
+
 ![](https://user-images.githubusercontent.com/41958506/203655004-a11f5a1c-d098-4e1a-958a-0293e50000b2.png)
 ![](https://user-images.githubusercontent.com/41958506/203655014-e6cae9df-aaf8-4537-8165-b8f44a177d3b.png)
