@@ -62,7 +62,6 @@ substitutions:
   device_name: "YOUR NSPANEL_NAME" 
   wifi_ssid: "YOUR WIFI SSID"
   wifi_password: "YOUR WIFI PASSWORD"
-  ota_password: "YOUR WIFI PASSWORD"
 
 ##### CHANGE ME #####
 
