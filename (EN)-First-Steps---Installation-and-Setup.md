@@ -62,7 +62,6 @@ substitutions:
   device_name: "YOUR NSPANEL_NAME" 
   wifi_ssid: "YOUR WIFI SSID"
   wifi_password: "YOUR WIFI PASSWORD"
-  ota_password: "YOUR WIFI PASSWORD"
 
 ##### CHANGE ME #####
 
@@ -124,7 +123,7 @@ _**"ESPHome: DEVICE_NAME_upload_tft"**_  --> (esphome.device_name_upload_tft)
 _**"http://IP_HOME_ASSISTANT:8123/local/nspanel_blank.tft"**_
 5. now the TFT file should be played on the NSPanel. It may take a moment until it is ready
 6. If everything worked, you should see only a white page on the NSPanel.
-7. now you can continue with the setup and configuration of my version. For this see [Kurz Version der Einrichtung von Esphome und Blueprint](https://github.com/Blackymas/NSPanel_HA_Blueprint/wiki/(DE)-Erste-Schritte-%7C-Installation-und-Einrichtung#1-kurz-version-der-einrichtung-von-esphome-und-blueprint) 
+7. now you can continue with the setup and configuration of my version. For this see [Short version of the setup of Esphome and Blueprint](https://github.com/Blackymas/NSPanel_HA_Blueprint/wiki/(EN)-First-Steps---Installation-and-Setup#1-short-version-of-the-setup-of-esphome-and-blueprint) 
 
 
 
