@@ -45,7 +45,7 @@
 
 > _**IMPORTANT!**_ The already existing code in the ESPHome file must be _**"COMPLETELY "**_ deleted and _**"REPLACED "**_ by the code below.
 
-> _**IMPORTANT!**_ in the block _**"CHANGE ME "**_ all values _**(device_name, wifi_ssid, wifi_password, ota_password)**_ in the _**" "**_ must be replaced by your own values. It is also possible to work here with _**"!secret "**_.
+> _**IMPORTANT!**_ in the block _**"CHANGE ME "**_ all values _**(device_name, wifi_ssid, wifi_password)**_ in the _**" "**_ must be replaced by your own values. It is also possible to work here with _**"!secret "**_.
 
 
 > _**ATTENTION!**_ for _**"device_name"**_ max. 15 characters _**[a-z] and [0-9]**_ may be used and all must be _**"lowercase"**_. Furthermore, characters like _**[-], [SPECIAL CHARACTARS] and [SPACES]**_ are forbidden and will cause problems with the blueprint.
