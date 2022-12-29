@@ -2,6 +2,10 @@
 
 ## This article is about the first configuration. All important steps for installation and setup of ESPHome and the Blueprint are described here.
 
+&nbsp;
+
+⭐ **_Step by Step [Setup Video](https://www.youtube.com/watch?v=3afPFg6kUdc)_**
+
 
 &nbsp;
 > ### _**ATTENTION! if you have already installed the version "nspanel-lovelace-ui" from joBr99 on your NSPanel, an intermediate step is necessary - otherwise it is not possible to install this or any other version.**_ 
