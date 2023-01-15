@@ -1,7 +1,7 @@
 # (EN) Blueprint | Setup and Description of the Blueprint
 
 
-## In diesem Beitrag geht es um die Einstellungen in der Blueprint Automatisierung. 
+## This article is covering the settings in the Blueprint Automation. 
 
 
 
