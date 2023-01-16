@@ -67,10 +67,10 @@ Alle Buttons bieten die Möglichkeit, die Ausführung der Aktion optional bestä
 
 ***
 
-![configuration_1](./configuration_1.png)
+(./assets/configuration_1.png)
 
-![configuration_2](./configuration_2.png)
+(./assets/configuration_2.png)
 
-![configuration_3](./configuration_3.png)
+(./assets/configuration_3.png)
 
-![configuration_4](./configuration_4.png)
+(./assets/configuration_4.png)
