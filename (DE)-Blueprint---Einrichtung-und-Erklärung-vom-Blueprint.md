@@ -28,7 +28,7 @@ Im Prinzip ist die Einrichtung der Automatisierung selbsterklärend. Nachfolgend
 16. **Left Button Switch:** Linker Hardware Button des NSPanel
 17. **Name Left Button Switch:** Text auf dem Screen über dem linken Hardware Button (Home Screen)
 18. **Right Button Switch:** Rechter Hardware Button des NSPanel
-19. Name Right Button Switch: Text auf dem Screen über dem rechten Hardware Button (Home Screen)
+19. **Name Right Button Switch:** Text auf dem Screen über dem rechten Hardware Button (Home Screen)
 20. **Name Button Page 1- 4:** Text auf den jeweiligen Button Screens.&nbsp;  
 
 
