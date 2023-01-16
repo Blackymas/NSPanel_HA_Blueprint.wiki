@@ -10,7 +10,7 @@ Im Prinzip ist die Einrichtung der Automatisierung selbsterklärend. Nachfolgend
 
 &nbsp;   
 # Parameter
-1. **ESPhome Node Name:**  Dies bezieht sich auf den ESPhome-Gerätenamen. Zulässig sind a-z, 0-9, keine Sonder- und Leerzeichen. Andere Zeichen. 
+1. **ESPhome Node Name:**  Dies bezieht sich auf den ESPhome-Gerätenamen. Zulässig sind a-z, 0-9, keine Sonder- und Leerzeichen. 
 2. **Language for NSPanel:** Über das Dropdown Menü kann die Sprache ausgewählt werden. Unterstützt werden derzeit 26 Sprachen.
 3. **Nextion TFT File Folder:** Kann freigelassen werden. Wird aber benötigt, wenn eine eigene TFT Konfiguration verwendet werden soll.
 4. **Delay:** Es kann bei schlechtem WLAN Signal vorkommen, dass Menüs nicht komplett geladen werden. Sollte dies vorkommen, kann hier ein Delay in 5ms Schritten eingestellt werden, um dies zu kompensieren.
