@@ -10,14 +10,14 @@ Im Prinzip ist die Einrichtung der Automatisierung selbsterklärend. Nachfolgend
 
 &nbsp;   
 # Parameter
-1. **ESPhome Node Name:**  Dies bezieht sich auf den ESPhome-Gerätenamen. Wichtiger Hinweis: Zur Trennung im Namen muss ein Unterstrich verwendent werden.
-2. **Language for NSPanel:** Sprachauswahl. Derzeit wird EN und DE unterstützt.
-3. Nextion TFT File Folder: Kann freigelassen werden. Wird aber benötigt, wenn eine eigene TFT Konfiguration verwendet werden soll.
+1. **ESPhome Node Name:**  Dies bezieht sich auf den ESPhome-Gerätenamen. Zulässig sind a-z, 0-9, keine Sonder- und Leerzeichen. Andere Zeichen. 
+2. **Language for NSPanel:** Über das Dropdown Menü kann die Sprache ausgewählt werden. Unterstützt werden derzeit 26 Sprachen.
+3. **Nextion TFT File Folder:** Kann freigelassen werden. Wird aber benötigt, wenn eine eigene TFT Konfiguration verwendet werden soll.
 4. **Delay:** Es kann bei schlechtem WLAN Signal vorkommen, dass Menüs nicht komplett geladen werden. Sollte dies vorkommen, kann hier ein Delay in 5ms Schritten eingestellt werden, um dies zu kompensieren.
 5. **Synchronisation of all all values:** Light und Cover Seiten (Werte) werden kontinuierlich upgedatet (kann zu Flackern führen).
 6. **Synchronisation of all all Sliders:** Light und Cover Seiten (Position der Cover) werden kontinuierlich upgedatet (kann zu Flackern führen).
 7. **Weather Integration:** Auswahl zwischen der HA Weather Integration oder dem genaueren Accuweather.
-8. **Name Weather:** Wenn Accuweather verwendet wird, muss hier der Name, der bei der Accuweather installation festgelegt wurde, eingegeben werden.
+8. **Name Weather:** Dropdown Menü zur Auswahl der zu verwendenden Weather Entität. Beispiel: Wenn in Punkt 7 "Accuweather" ausgewählt wird, so muss hier die Entität für Accuweather ausgewählt werden.
 9. **Outdoor Temperature:** Optional kann hier der Wert eines Aussentemperatur Sensor verwendet werden. Falls kein separater Sensor verwendet wird, wird der Wert der Wetter-Integration verwendet.
 10. **Humidity Sensor:** Optionaler Aussen-Feuchte Sensor.
 11. **Hot Water Temperatur Sensor:** Optionaler Heiss Wasser Sensor.
@@ -38,10 +38,10 @@ Die Buttons sind durch Wischen auf dem Home Screen nach rechts zu erreichen und 
 
 Die Buttons sind wie folgt nummeriert:
 
-|         | Screen 1    | Screen 2    | Screen 3    | Screen 4    |
-| ------- | ----------- | ----------- | ----------- | ----------- |
-| Zeile 1 | 01 02 03 04 | 09 10 11 12 | 17 18 19 20 | 25 26 27 28 |
-| Zeile 2 | 05 06 07 08 | 13 14 15 16 | 21 22 23 24 | 29 30 31 32 |
+|         | Button Page 1 | Button Page 2 | Button Page 3 | Button Page 4 |
+| ------- | ------------- | ------------- | ------------- | ------------- |
+| Zeile 1 | 01 02 03 04   | 09 10 11 12   | 17 18 19 20   | 25 26 27 28   |
+| Zeile 2 | 05 06 07 08   | 13 14 15 16   | 21 22 23 24   | 29 30 31 32   |
 
 Es können folgende Entitäten hinterlegt werden:
 
