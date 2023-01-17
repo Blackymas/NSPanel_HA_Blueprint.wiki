@@ -28,3 +28,4 @@ Das Update des Displays kann über das UI erfolgen.
 3. Das Display beginnt den Update Prozess und startet anschließend neu
 
    ![DisplayUpdate](./assets/DisplayUpdate.PNG)
+
