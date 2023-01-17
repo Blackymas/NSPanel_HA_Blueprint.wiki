@@ -15,12 +15,12 @@ In principal, setting up the automation is self explaining. Below you will find 
 7. **Weather Integration:** Choose between HA Weather Integration or the more accurate Accuweather.
 8. **Name Weather:** Dropdown menu to select the weather entity to use. Example: If "Accuweather" is selected in option 7, the entity for Accuweather must be selected here.
 9. **Outdoor Temperature:** Optionally the value of an outdoor temperature sensor can be used here. If no separate sensor is used, the value of the weather integration is used.
-10. **Humidity Sensor:** Optional outdoor humidity sensor.
+10. **Humidity Sensor:** Optional indoor humidity sensor.
 11. **Hot Water Temperature Sensor:** Optional hot water sensor.
 12. **Hot Water Switch:** Optional hot water switch, e.g. for a boiler.
 13. **Top 04 Flame:** Displays a flame symbol on the home screen, e.g. when a therme is switched on (On).
 14. **Climate to Control:** If a Climate Integration is to be controlled, it must be entered here. This can then be accessed via the temperature on the home screen of the NSPanel.
-15. **Climate Control optimistic Mode:** Depending on the climate control, the optimistic mode can be used for a better response.
+15. **Climate Control optimistic Mode:** Depending on the climate control, the optimistic mode can be used for a better response. The value is being transmitted after leaving the screen.
 16. **Left Button Switch:** Left Hardware Button of the NSPanel.
 17. **Name Left Button Switch:** Text on the screen above the left hardware button (Home Screen).
 18. **Right Button Switch:** Right Hardware Button of the NSPanel.
@@ -30,7 +30,9 @@ In principal, setting up the automation is self explaining. Below you will find 
 
 
 **Buttons 01-32**
-The buttons can be reached by swiping to the right on the home screen and are identical in their function.
+The buttons can be reached by swiping on the home screen and are identical in their function.
+
+You can either swipe through all 4 button pages by going to the left, or directly access the pages by swiping up, down, or right.
 
 ![button_screen](./assets/button_screen.png)
 

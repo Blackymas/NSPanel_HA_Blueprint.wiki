@@ -14,12 +14,12 @@ Im Prinzip ist die Einrichtung der Automatisierung selbsterklärend. Nachfolgend
 7. **Weather Integration:** Auswahl zwischen der HA Weather Integration oder dem genaueren Accuweather.
 8. **Name Weather:** Dropdown Menü zur Auswahl der zu verwendenden Weather Entität. Beispiel: Wenn in Punkt 7 "Accuweather" ausgewählt wird, so muss hier die Entität für Accuweather ausgewählt werden.
 9. **Outdoor Temperature:** Optional kann hier der Wert eines Aussentemperatur Sensor verwendet werden. Falls kein separater Sensor verwendet wird, wird der Wert der Wetter-Integration verwendet.
-10. **Humidity Sensor:** Optionaler Aussen-Feuchte Sensor.
+10. **Humidity Sensor:** Optionaler Innen-Feuchte Sensor.
 11. **Hot Water Temperatur Sensor:** Optionaler Heiss Wasser Sensor.
 12. **Hot Water Switch:** Optionaler Warm Wasser Schalter, bspw. für einen Boiler.
 13. **Top 04 Flame:** Zeigt ein Flammen-Symbol auf dem Home Screen an, bspw. wenn eine Therme angeschaltet (On) ist.
 14. **Climate to Control:** Wenn eine Climate Integration gesteuert werden soll, muss diese hier eingegeben werden. Erreichbar ist diese dann über die Temperatur auf dem Home Screen des NSPanels.
-15. **Climate Control optimistic Mode:** Abhängig von der Klima Steuerung, kann für ein besseres Ansprechverhalten der Optimistic Mode verwendet werden.
+15. **Climate Control optimistic Mode:** Abhängig von der Klima Steuerung, kann für ein besseres Ansprechverhalten der Optimistic Mode verwendet werden. Die vorgenommenen Änderungen werden erst bei verlassen des Screens auf das Device übertragen.
 16. **Left Button Switch:** Linker Hardware Button des NSPanel
 17. **Name Left Button Switch:** Text auf dem Screen über dem linken Hardware Button (Home Screen)
 18. **Right Button Switch:** Rechter Hardware Button des NSPanel
@@ -29,7 +29,9 @@ Im Prinzip ist die Einrichtung der Automatisierung selbsterklärend. Nachfolgend
 
 
 **Buttons 01-32**
-Die Buttons sind durch Wischen auf dem Home Screen nach rechts zu erreichen und in ihrer Funktion völlig identisch.
+Die Buttons sind durch Wischen auf dem Home Screen zu erreichen und in ihrer Funktion völlig identisch.
+
+Entweder können nacheinander die einzelnen Button Pages durch Wischen nach links erreicht werden, oder direkt auf die Button Pages durch Wischen nach oben, unten oder rechts angesprungen werden.
 
 ![button_screen](./assets/button_screen.png)
 
