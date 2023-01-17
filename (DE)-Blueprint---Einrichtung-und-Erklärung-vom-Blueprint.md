@@ -1,16 +1,11 @@
-# (DE) Blueprint | Einrichtung und Erklärung vom Blueprint
+Dieser Artikel befasst sich mit den Einstellungen in der Blueprint Automatisierung.   
 
-
-## Dieser Artikel befasst sich mit den Einstellungen in der Blueprint Automatisierung.
-
-&nbsp;   
-Die Blueprint Automation ist das zentrale Konfigurationselement dieser Lösung für das NSPanel.
-&nbsp; 
+Die Blueprint Automation ist das zentrale Konfigurationselement dieser Lösung für das NSPanel.&nbsp;
 Im Prinzip ist die Einrichtung der Automatisierung selbsterklärend. Nachfolgend werden die einzelnen Elemente des Blueprints beschrieben.
 
 &nbsp;   
 # Parameter
-1. **ESPhome Node Name:**  Dies bezieht sich auf den ESPhome-Gerätenamen. Zulässig sind a-z, 0-9, keine Sonder- und Leerzeichen. 
+1. **ESPhome Node Name:**  Bezieht sich auf den ESPhome-Gerätenamen. Zulässig sind die Zeichen a-z, 0-9, jedoch keine Sonder- und Leerzeichen. Dies ist eine Einschränkung seitens HA, da aus dem Device-Name des Blueprints die jeweiligen Entity_IDs generiert werden.
 2. **Language for NSPanel:** Über das Dropdown Menü kann die Sprache ausgewählt werden. Unterstützt werden derzeit 26 Sprachen.
 3. **Nextion TFT File Folder:** Kann freigelassen werden. Wird aber benötigt, wenn eine eigene TFT Konfiguration verwendet werden soll.
 4. **Delay:** Es kann bei schlechtem WLAN Signal vorkommen, dass Menüs nicht komplett geladen werden. Sollte dies vorkommen, kann hier ein Delay in 5ms Schritten eingestellt werden, um dies zu kompensieren.
@@ -35,6 +30,8 @@ Im Prinzip ist die Einrichtung der Automatisierung selbsterklärend. Nachfolgend
 
 **Buttons 01-32**
 Die Buttons sind durch Wischen auf dem Home Screen nach rechts zu erreichen und in ihrer Funktion völlig identisch.
+
+![button_screen](./assets/button_screen.png)
 
 Die Buttons sind wie folgt nummeriert:
 
