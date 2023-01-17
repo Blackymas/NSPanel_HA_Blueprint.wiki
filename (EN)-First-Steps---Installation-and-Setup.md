@@ -1,8 +1,4 @@
-# (EN) First Steps - Installation and Setup
-
-## This article is about the first configuration. All important steps for installation and setup of ESPHome and the Blueprint are described here.
-
-&nbsp;
+This section covers the initial configuration. All important steps for installation and setup of ESPHome and the Blueprint are described here.&nbsp;
 
 ⭐ **_Step by Step [Setup Video](https://www.youtube.com/watch?v=3afPFg6kUdc)_**
 
