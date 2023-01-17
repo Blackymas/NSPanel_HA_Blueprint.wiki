@@ -15,9 +15,7 @@ Das Update des Displays kann über das UI erfolgen.
 3. Automationen neu laden oder Home Assistant neu starten
 4. Der neue Blueprint steht zur Verfügung. Bereits vorgenommene Einstellungen werden übernommen.
 
-
-
-![BlueprintUpdate](C:\Users\Steffen Ochsenreithe\Desktop\BlueprintUpdate.PNG)
+![BlueprintUpdate](./assets/BlueprintUpdate.PNG)
 
 ------
 
@@ -29,6 +27,4 @@ Das Update des Displays kann über das UI erfolgen.
 
 3. Das Display beginnt den Update Prozess und startet anschließend neu
 
-   
-
-   ![DisplayUpdate](C:\Users\Steffen Ochsenreithe\Desktop\DisplayUpdate.PNG)
+   ![DisplayUpdate](./assets/DisplayUpdate.PNG)
