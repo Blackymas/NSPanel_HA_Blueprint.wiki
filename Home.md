@@ -21,7 +21,7 @@ This Wiki will grow over time and we are trying to keep up with the rapid develo
 
 [(DE) HowTo | Alle wichtigen Dinge die man wissen sollte](https://github.com/Blackymas/NSPanel_HA_Blueprint/wiki/(DE)-HowTo---Alle-wichtigen-Dinge-die-man-wissen-sollte)
 
-[(DE) HowTo | Update Blueprint und Display](https://github.com/Blackymas/NSPanel_HA_Blueprint/wiki/(DE)-Update---Blueprint-und-Panel)&nbsp;  
+
 
 
 ***
