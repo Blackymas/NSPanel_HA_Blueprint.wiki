@@ -8,6 +8,15 @@ This Wiki will grow over time and we are trying to keep up with the rapid develo
 &nbsp; 
 &nbsp; 
 
+# SETUP and OVERVIEW Video´s
+
+DE - 
+
+EN - 
+
+THA - 
+&nbsp; 
+&nbsp; 
 # Navigation:
 
 &nbsp; 
