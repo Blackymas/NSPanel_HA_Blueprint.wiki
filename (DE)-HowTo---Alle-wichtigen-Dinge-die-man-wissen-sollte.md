@@ -17,6 +17,14 @@ In diesem Beitrag werden wir alle wichtigen Dinge zu verschiedenen Themen zusamm
 # Inhalt:
 
 1. [Wie erstelle ich "Issues" wenn ich ein Problem habe ](https://github.com/Blackymas/NSPanel_HA_Blueprint/wiki/(DE)-HowTo---Alle-wichtigen-Dinge-die-man-wissen-sollte#1-wie-erstelle-ich-issues-wenn-ich-ein-problem-habe) 
+1. Update ESPhome, Blueprint und TFT
+1. Manueller TFT Upload über lokalen HA
+1. Upload TFT Fehler und Lösung
+1. Notification via HA
+1. Climate für Relay (Fußbodenheizung)
+1. Schnell Navigation
+1. RTTL Sound abspielen
+1. Erweiterte Funktionen und Automatisierungen
 
 
 
@@ -31,8 +39,8 @@ In diesem Beitrag werden wir alle wichtigen Dinge zu verschiedenen Themen zusamm
 > _**Um dein Problem lösen zu können, ist es für uns wichtig so viele Informationen wie möglich zu haben**_
 
 * Probleme können auf DE oder EN erstellt werden.
-* beschreibe dein Problem so genau wie möglich.
-* schreibe bitte deine ESPHome und Home Assistant Version 
+* Beschreibe dein Problem so genau wie möglich.
+* Schreibe bitte deine ESPHome und Home Assistant Version 
 * gehe bitte auf deine Automation und dann auf die "3 Punkte" und danach auf _**Als YAML bearbeiten**_. Kopiere den kompletten Code und füge es dem Ticket bei
 * Ein wichtiger "Helfer" beim lösen der Probleme ist der Trace einer Automation. Den Trace findest du unter _**Einstellungen --> Automatisierungen & Szenen --> deine NSPanel Automatisierung --> Traces (rechts oben)**_
 
