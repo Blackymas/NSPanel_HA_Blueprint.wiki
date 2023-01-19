@@ -1,4 +1,4 @@
-Dieser Artikel befasst sich mit den Einstellungen in der Blueprint Automatisierung.   
+Dieser Artikel befasst sich mit den Einstellungen in der Blueprint Automatisierung. 
 
 Die Blueprint Automation ist das zentrale Konfigurationselement dieser Lösung für das NSPanel.&nbsp;
 Im Prinzip ist die Einrichtung der Automatisierung selbsterklärend. Nachfolgend werden die einzelnen Elemente des Blueprints beschrieben.
