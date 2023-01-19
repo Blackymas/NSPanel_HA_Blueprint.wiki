@@ -35,5 +35,5 @@ This Wiki will grow over time and we are trying to keep up with the rapid develo
 
 [(EN) Blueprint | Setup and explanation of the Blueprint](https://github.com/Blackymas/NSPanel_HA_Blueprint/wiki/(EN)-Blueprint---Setup-and-Description-of-the-Blueprint)
 
-[(EN) HowTo | All important things you should know](https://github.com/Blackymas/NSPanel_HA_Blueprint/wiki/(EN)-HowTo---all-important-things-you-should-know)
+[(EN) HowTo | All important things you should know](https://github.com/Blackymas/NSPanel_HA_Blueprint/wiki/(EN)-HowTo---All-important-thing-you-should-know)
 
