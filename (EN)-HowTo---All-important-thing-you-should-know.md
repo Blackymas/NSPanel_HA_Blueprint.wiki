@@ -26,7 +26,7 @@ In this post we will collect all the important things about different topics tha
 5. Manual TFT upload via local HA (coming soon)
 6. Upload TFT error and solution (coming soon
 7. Notification via HA (coming soon)
-8. [Climate for relays](https://github.com/Blackymas/NSPanel_HA_Blueprint/wiki/(EN)-HowTo---All-important-thing-you-should-know#8-climate-for-relays)
+8. [Climate control with relays](https://github.com/Blackymas/NSPanel_HA_Blueprint/wiki/(EN)-HowTo---All-important-thing-you-should-know#8-climate-control-with-relays)
 9. [Display internal switches as lamp in HA](https://github.com/Blackymas/NSPanel_HA_Blueprint/wiki/(EN)-HowTo---All-important-thing-you-should-know#9-display-internal-switches-as-lamp-in-ha)
 10. Quick navigation (coming soon)
 11. [Call certain pages directly](https://github.com/Blackymas/NSPanel_HA_Blueprint/wiki/(EN)-HowTo---All-important-thing-you-should-know#11-call-certain-pages-directly)
@@ -245,7 +245,7 @@ coming soon
 
 ------
 
-## 14. Start Automation via Input_Boolean
+## 14. Start Automations via Input_Boolean
 
 Although the NSPanel can execute scripts directly over the buttons, there is also the possibility of starting automations directly by the means of Input_Boolean.
 
