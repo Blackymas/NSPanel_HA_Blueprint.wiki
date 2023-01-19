@@ -1,4 +1,4 @@
-Dieser Artikel beschreibt den Updatevorgang für den NSPanel Blueprint sowie das Display.   
+In diesem Artikel sind Beispiele für Automationen zusammengestellt. beschreibt den Updatevorgang für den NSPanel Blueprint sowie das Display.   
 
 Derzeit bietet HA nicht die Möglichkeit, Blueprints direkt über das UI upzudaten. Dies muss manuell bspw. über den File Editor geschehen.
 
