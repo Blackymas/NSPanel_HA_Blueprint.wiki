@@ -5,18 +5,14 @@ Im Prinzip ist die Einrichtung der Automatisierung selbsterklärend. Nachfolgend
 
 &nbsp;   
 # Parameter
-1. **ESPhome Node Name:**  
+### 1. ESPhome Node Name: 
 > _Bezieht sich auf den ESPhome-Gerätenamen. Zulässig sind die Zeichen a-z, 0-9, jedoch keine Sonder- und Leerzeichen. Dies ist eine Einschränkung seitens HA, da aus dem Device-Name des Blueprints die jeweiligen Entity_IDs generiert werden._
 
-2. **Language for NSPanel:** 
+### 2. Language for NSPanel: 
 > _Über das Dropdown Menü kann die Sprache ausgewählt werden. Unterstützt werden derzeit 26 Sprachen._
-
-&nbsp;   
-
-3. **Nextion TFT File Folder:** 
+ 
+### 3. Nextion TFT File Folder:
 > Kann freigelassen werden. Wird aber benötigt, wenn eine eigene TFT Konfiguration verwendet werden soll.
-
-&nbsp;   
 
 4. **Delay:** Es kann bei schlechtem WLAN Signal vorkommen, dass Menüs nicht komplett geladen werden. Sollte dies vorkommen, kann hier ein Delay in 5ms Schritten eingestellt werden, um dies zu kompensieren.
 5. **Synchronisation of all all values:** Light und Cover Seiten (Werte) werden kontinuierlich upgedatet (kann zu Flackern führen).
