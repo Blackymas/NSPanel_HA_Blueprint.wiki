@@ -23,8 +23,8 @@ In diesem Beitrag werden wir alle wichtigen Dinge zu verschiedenen Themen zusamm
 1. Manueller TFT Upload über lokalen HA (in Arbeit)
 1. Upload TFT Fehler und Lösung (in Arbeit)
 1. Notification via HA (in Arbeit)
-1. [Climate für Relays (Fußbodenheizung/Heizungsregler)](https://github.com/Blackymas/NSPanel_HA_Blueprint/wiki/(DE)-HowTo---Alle-wichtigen-Dinge-die-man-wissen-sollte#8-climate-fuer-relays-(fussbodenheizung/heizungsregler))
-1. [Interne Switches als Lampe etc. darstellen in HA](https://github.com/Blackymas/NSPanel_HA_Blueprint/wiki/(DE)-HowTo---Alle-wichtigen-Dinge-die-man-wissen-sollte#9-interne-switches-als-lampe-etc.-darstellen-in-ha)
+1. [Climate für Relays](https://github.com/Blackymas/NSPanel_HA_Blueprint/wiki/(DE)-HowTo---Alle-wichtigen-Dinge-die-man-wissen-sollte#8-climate-für-relays)
+1. [Interne Switches als Lampe darstellen in HA](https://github.com/Blackymas/NSPanel_HA_Blueprint/wiki/(DE)-HowTo---Alle-wichtigen-Dinge-die-man-wissen-sollte#9-interne-switches-als-lampe-darstellen-in-ha)
 1. Schnell Navigation (in Arbeit)
 1. [Bestimmte Seiten direkt aufrufen](https://github.com/Blackymas/NSPanel_HA_Blueprint/wiki/(DE)-HowTo---Alle-wichtigen-Dinge-die-man-wissen-sollte#11-bestimmte-seiten-direkt-aufrufen)
 1. [RTTTL Sound abspielen](https://github.com/Blackymas/NSPanel_HA_Blueprint/wiki/(DE)-HowTo---Alle-wichtigen-Dinge-die-man-wissen-sollte#12-rtttl-sound-abspielen)
@@ -142,7 +142,7 @@ In Arbeit
 
 ------
 
-## 8. Climate für Relays (Fußbodenheizung/Heizungsregler)
+## 8. Climate für Relays
 
 >Um das NSPanel zur Steuerung eines Heizkörpers oder einer Fussbodenheizung zu nutzen, muss im HA mindestens ein Generic Thermostat angelegt sein. Siehe hierzu: https://www.home-assistant.io/integrations/generic_thermostat/
 >
@@ -175,7 +175,7 @@ climate:
 
 ------
 
-## 9. Interne Switches als Lampe etc. darstellen in HA
+## 9. Interne Switches als Lampe darstellen in HA
 
 > In der Welt von Home Assistant ist das Relays im NSPanel ein Schalter. Und obwohl das im Allgemeinen richtig ist, werden diese Relays oft z. B. für eine Leuchte oder einen Ventilator verwendet. Wenn nun bspw. eine Lampe direkt mit dem Relays geschaltet wird, so ist es wünschenswert, dass auch im HA der Switch als Lampe angezeigt wird oder diese "Lampe" einer Lichter-Gruppe hinzugefügt werden soll.
 >
