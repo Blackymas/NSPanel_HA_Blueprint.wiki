@@ -19,7 +19,7 @@ In diesem Beitrag werden wir alle wichtigen Dinge zu verschiedenen Themen zusamm
 1. [Wie erstelle ich "Issues" wenn ich ein Problem habe ](https://github.com/Blackymas/NSPanel_HA_Blueprint/wiki/(DE)-HowTo---Alle-wichtigen-Dinge-die-man-wissen-sollte#1-wie-erstelle-ich-issues-wenn-ich-ein-problem-habe) 
 1. [Update Blueprint](https://github.com/Blackymas/NSPanel_HA_Blueprint/wiki/(DE)-HowTo---Alle-wichtigen-Dinge-die-man-wissen-sollte#2-update-blueprint)
 1. [Update ESPHome](https://github.com/Blackymas/NSPanel_HA_Blueprint/wiki/(DE)-HowTo---Alle-wichtigen-Dinge-die-man-wissen-sollte#3-update-esphome)
-1. [Update TFT](https://github.com/Blackymas/NSPanel_HA_Blueprint/wiki/(DE)-HowTo---Alle-wichtigen-Dinge-die-man-wissen-sollte#3-update-tft)
+1. [Update TFT](https://github.com/Blackymas/NSPanel_HA_Blueprint/wiki/(DE)-HowTo---Alle-wichtigen-Dinge-die-man-wissen-sollte#4-update-tft)
 1. Manueller TFT Upload über lokalen HA (in Arbeit)
 1. Upload TFT Fehler und Lösung (in Arbeit)
 1. Notification via HA (in Arbeit)
@@ -124,25 +124,25 @@ use_blueprint:
 
 ------
 
-Manueller TFT Upload über lokalen HA
+## 5. Manueller TFT Upload über lokalen HA
 
 In Arbeit
 
 ------
 
-## 5. Upload TFT Fehler und Lösung 
+## 6. Upload TFT Fehler und Lösung 
 
 In Arbeit
 
 ------
 
-## 6. Notification via HA
+## 7. Notification via HA
 
 In Arbeit
 
 ------
 
-## 7. Climate für Relays (Fußbodenheizung/Heizungsregler)
+## 8. Climate für Relays (Fußbodenheizung/Heizungsregler)
 
 >Um das NSPanel zur Steuerung eines Heizkörpers oder einer Fussbodenheizung zu nutzen, muss im HA mindestens ein Generic Thermostat angelegt sein. Siehe hierzu: https://www.home-assistant.io/integrations/generic_thermostat/
 >
@@ -175,7 +175,7 @@ climate:
 
 ------
 
-## 8. Interne Switches als Lampe etc. darstellen in HA
+## 9. Interne Switches als Lampe etc. darstellen in HA
 
 > In der Welt von Home Assistant ist das Relays im NSPanel ein Schalter. Und obwohl das im Allgemeinen richtig ist, werden diese Relays oft z. B. für eine Leuchte oder einen Ventilator verwendet. Wenn nun bspw. eine Lampe direkt mit dem Relays geschaltet wird, so ist es wünschenswert, dass auch im HA der Switch als Lampe angezeigt wird oder diese "Lampe" einer Lichter-Gruppe hinzugefügt werden soll.
 >
@@ -187,13 +187,13 @@ climate:
 
 ------
 
-## 9. Schnell Navigation
+## 10. Schnell Navigation
 
 In Arbeit
 
 ------
 
-## 10. Bestimmte Seiten direkt aufrufen
+## 11. Bestimmte Seiten direkt aufrufen
 
 > Manchmal kann es Sinn machen, automatisch eine bestimmte Seite des Displays anzeigen zu lassen. Um dies zu tun, kann folgender Service genutzt werden:
 
@@ -211,7 +211,7 @@ data:
 
 ------
 
-## 11. RTTTL Sound abspielen
+## 12. RTTTL Sound abspielen
 
 > Via HA kann ein RTTTL an das NSPanel geschickt werden. Eigene Melodien sind möglich. Dies kann verwendet werden für akustische Rückmeldungen 
 >
@@ -231,13 +231,13 @@ The Simpsons:d=4,o=5,b=160:c.6,e6,f#6,8a6,g.6,e6,c6,8a,8f#,8f#,8f#,2g,8p,8p,8f#,
 
 ------
 
-## 12. Erweiterte Funktionen und Automatisierungen
+## 13. Erweiterte Funktionen und Automatisierungen
 
 In Arbeit
 
 ------
 
-## 13. Automationen starten via Input_Boolean
+## 14. Automationen starten via Input_Boolean
 
 >Obwohl mit dem NSPanel Scripts direkt über die Buttons gestartet werden können, gibt es auch die Möglichkeit, mittels Input_Boolean direkt Automationen zu starten.
 >
