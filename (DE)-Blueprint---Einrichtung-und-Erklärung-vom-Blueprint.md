@@ -6,7 +6,7 @@ Im Prinzip ist die Einrichtung der Automatisierung selbsterklärend. Nachfolgend
 &nbsp;   
 # Parameter
 ### 1. ESPhome Node Name: 
-> _Bezieht sich auf den ESPhome-Gerätenamen. Zulässig sind die Zeichen a-z, 0-9, jedoch keine Sonder- und Leerzeichen. Dies ist eine Einschränkung seitens HA, da aus dem Device-Name des Blueprints die jeweiligen Entity_IDs generiert werden._
+> _Bezieht sich auf den ESPhome-Gerätenamen. **Zulässig sind die Zeichen a-z, 0-9, jedoch keine Sonder- und Leerzeichen**. Dies ist eine Einschränkung seitens HA, da aus dem Device-Name des Blueprints die jeweiligen Entity_IDs generiert werden._
 
 ### 2. Language for NSPanel: 
 > _Über das Dropdown Menü kann die Sprache ausgewählt werden. Unterstützt werden derzeit 26 Sprachen._
