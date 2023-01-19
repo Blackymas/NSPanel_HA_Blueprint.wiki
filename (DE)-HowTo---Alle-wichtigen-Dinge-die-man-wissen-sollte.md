@@ -17,14 +17,14 @@ In diesem Beitrag werden wir alle wichtigen Dinge zu verschiedenen Themen zusamm
 # Inhalt:
 
 1. [Wie erstelle ich "Issues" wenn ich ein Problem habe ](https://github.com/Blackymas/NSPanel_HA_Blueprint/wiki/(DE)-HowTo---Alle-wichtigen-Dinge-die-man-wissen-sollte#1-wie-erstelle-ich-issues-wenn-ich-ein-problem-habe) 
-1. Update ESPhome, Blueprint und TFT
-1. Manueller TFT Upload über lokalen HA
-1. Upload TFT Fehler und Lösung
-1. Notification via HA
-1. Climate für Relay (Fußbodenheizung)
-1. Schnell Navigation
-1. RTTL Sound abspielen
-1. Erweiterte Funktionen und Automatisierungen
+1. Update ESPhome, Blueprint und TFT (in Arbeit)
+1. Manueller TFT Upload über lokalen HA (in Arbeit)
+1. Upload TFT Fehler und Lösung (in Arbeit)
+1. Notification via HA (in Arbeit)
+1. Climate für Relay (Fußbodenheizung) (in Arbeit)
+1. Schnell Navigation (in Arbeit)
+1. RTTL Sound abspielen (in Arbeit)
+1. Erweiterte Funktionen und Automatisierungen (in Arbeit)
 
 
 
