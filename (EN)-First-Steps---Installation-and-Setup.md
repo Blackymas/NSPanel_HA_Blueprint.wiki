@@ -107,7 +107,7 @@ packages:
 &nbsp;
 
 ### 6. Now the NSPanel can be flashed with the new ESPHome code. 
-> how to flash the NSPanel you can see here [Anleitung NSPanel Flashen](https://www.youtube.com/watch?v=3afPFg6kUdc)
+> how to flash the NSPanel you can see here [HowTo - Flash NSPanel with ESPhome](https://www.youtube.com/watch?v=jpSTA_ILB8g)
 
 ### 7. After the NSPanel is flashed, you can go to _**"Settings --> Devices & Services --> Add Integration"**_ to add your new device and finish setting it up.
 
