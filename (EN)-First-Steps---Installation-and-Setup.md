@@ -1,6 +1,6 @@
 This section covers the initial configuration. All important steps for installation and setup of ESPHome and the Blueprint are described here.&nbsp;
 
-⭐ **_Step by Step [Setup Video](https://www.youtube.com/watch?v=3afPFg6kUdc)_**
+⭐ **_Step by Step [Setup Video](https://www.youtube.com/watch?v=jpSTA_ILB8g)_**
 
 
 &nbsp;
