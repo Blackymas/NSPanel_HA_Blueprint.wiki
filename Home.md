@@ -13,6 +13,7 @@ This Wiki will grow over time and we are trying to keep up with the rapid develo
 DE - **_[Einrichtungs und Konfigurations Video](https://www.youtube.com/watch?v=3afPFg6kUdc) - SmartHome yourself_**
 
 EN - **_[Overview and features](https://www.youtube.com/watch?v=b7vW4YtUaTs) - Mark Watt Tech_**
+EN - **_[HOW TO Setup](https://www.youtube.com/watch?v=jpSTA_ILB8g) - Mark Watt Tech_**
 
 &nbsp; 
 &nbsp; 
