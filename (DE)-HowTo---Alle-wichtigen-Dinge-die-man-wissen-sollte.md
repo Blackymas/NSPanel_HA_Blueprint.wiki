@@ -22,7 +22,7 @@ In diesem Beitrag werden wir alle wichtigen Dinge zu verschiedenen Themen zusamm
 1. [Update TFT](https://github.com/Blackymas/NSPanel_HA_Blueprint/wiki/(DE)-HowTo---Alle-wichtigen-Dinge-die-man-wissen-sollte#4-update-tft)
 1. Manueller TFT Upload über lokalen HA (in Arbeit)
 1. Upload TFT Fehler und Lösung (in Arbeit)
-1. Notification via HA (in Arbeit)
+1. [Notification via HA](https://github.com/Blackymas/NSPanel_HA_Blueprint/wiki/(DE)-HowTo---Alle-wichtigen-Dinge-die-man-wissen-sollte#7-notification-via-ha)
 1. [Climate für Relays](https://github.com/Blackymas/NSPanel_HA_Blueprint/wiki/(DE)-HowTo---Alle-wichtigen-Dinge-die-man-wissen-sollte#8-climate-für-relays)
 1. [Interne Switches als Lampe darstellen in HA](https://github.com/Blackymas/NSPanel_HA_Blueprint/wiki/(DE)-HowTo---Alle-wichtigen-Dinge-die-man-wissen-sollte#9-interne-switches-als-lampe-darstellen-in-ha)
 1. Schnell Navigation (in Arbeit)
@@ -140,7 +140,41 @@ In Arbeit
 
 ## 7. Notification via HA
 
-In Arbeit
+Um eine Notification auf dem NSPanel anzeigen zu lassen, kann folgender Service Call verwendet werden:
+
+```
+service: esphome.panelname_notification_show
+data:
+  label: Example text
+  text: Example text
+```
+
+Um die Notifications auf dem Panel zu bestätigen, kann folgender Service Call verwendet werden:
+
+```
+service: esphome.panelname_notification_clear
+data: {}
+```
+
+
+Die Notifications können einfach in eine Automation mit aufgenommen werden:
+
+```
+description: ""
+mode: single
+trigger:
+  - platform: state
+    entity_id:
+      - binary_sensor.motion_detector
+    to: "on"
+    condition: []
+    action:
+  - service: esphome.panelname_notification_show
+    data:
+      label: Motion Detected
+      text: Example for a Notification on the Panel Screen
+```
+
 
 ------
 
@@ -154,7 +188,7 @@ Beispielkonfiguration Generic Thermostat:
 climate:
   - platform: generic_thermostat
     name: Study
-    heater: switch.study_heater ## Wenn das NSPanel Relays den Heizkreis Regler schaltet, kann dieses hier definiert werden
+    heater: switch.study_heater ## Wenn das NSPanel Relays den Heizkreis Regler schaltet, kann dieser hier definiert werden
     target_sensor: sensor.study_temperature ## Hier kann der NSPanel Sensor verwendet werden
     min_temp: 15
     max_temp: 21

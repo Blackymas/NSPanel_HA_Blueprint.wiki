@@ -25,7 +25,7 @@ In this post we will collect all the important things about different topics tha
 4. [Update TFT](https://github.com/Blackymas/NSPanel_HA_Blueprint/wiki/(EN)-HowTo---All-important-thing-you-should-know#4-update-tft)
 5. Manual TFT upload via local HA (coming soon)
 6. Upload TFT error and solution (coming soon)
-7. Notification via HA (coming soon)
+7. [Notification via HA](https://github.com/Blackymas/NSPanel_HA_Blueprint/wiki/(EN)-HowTo---All-important-thing-you-should-know#7-notification-via-ha)
 8. [Climate control with relays](https://github.com/Blackymas/NSPanel_HA_Blueprint/wiki/(EN)-HowTo---All-important-thing-you-should-know#8-climate-control-with-relays)
 9. [Display internal switches as lamp in HA](https://github.com/Blackymas/NSPanel_HA_Blueprint/wiki/(EN)-HowTo---All-important-thing-you-should-know#9-display-internal-switches-as-lamp-in-ha)
 10. Quick navigation (coming soon)
@@ -146,7 +146,45 @@ coming soon
 
 ## 7. Notification via HA
 
-coming soon
+To show a notification on the NSPAnel, the following service call can be used:
+
+```
+service: esphome.panelname_notification_show
+data:
+  label: Example text
+  text: Example text
+```
+
+To clear any notifications, the following service call can be used:
+
+```
+service: esphome.panelname_notification_clear
+data: {}
+```
+
+
+To use the notifications in an automation, again simply use the service call as shown in the example below:
+
+```
+description: ""
+mode: single
+trigger:
+  - platform: state
+    entity_id:
+      - binary_sensor.motion_detector
+    to: "on"
+    condition: []
+    action:
+  - service: esphome.panelname_notification_show
+    data:
+      label: Motion Detected
+      text: Example for a Notification on the Panel Screen
+```
+
+
+------
+
+## 
 
 ------
 
