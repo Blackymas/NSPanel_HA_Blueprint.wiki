@@ -23,27 +23,27 @@ EN - **_[HOW TO Setup](https://www.youtube.com/watch?v=jpSTA_ILB8g) - Mark Watt 
 &nbsp; 
 &nbsp; 
 
-## DE 🇩🇪
-
-[(DE) Erste Schritte | Installation und Einrichtung](https://github.com/Blackymas/NSPanel_HA_Blueprint/wiki/(DE)-Erste-Schritte---Installation-und-Einrichtung)
-
-[(DE) Blueprint | Einrichtung und Erklärung vom Blueprint](https://github.com/Blackymas/NSPanel_HA_Blueprint/wiki/(DE)-Blueprint---Einrichtung-und-Erkl%C3%A4rung-vom-Blueprint)
-
-[(DE) HowTo | Alle wichtigen Dinge die man wissen sollte](https://github.com/Blackymas/NSPanel_HA_Blueprint/wiki/(DE)-HowTo---Alle-wichtigen-Dinge-die-man-wissen-sollte)
-
-
-
-
-***
-
-
-&nbsp;  
 
 ## EN 🇺🇸
+#### Setup
+[(EN) First Steps | Installation and Setup](https://github.com/Blackymas/NSPanel_HA_Blueprint/wiki/(EN)-First-Steps---Installation-and-Setup)<br>
+[(EN) Blueprint | Setup and explanation of the Blueprint](https://github.com/Blackymas/NSPanel_HA_Blueprint/wiki/(EN)-Blueprint---Setup-and-Description-of-the-Blueprint)<br>
+[(EN) HowTo | All important things you should know](https://github.com/Blackymas/NSPanel_HA_Blueprint/wiki/(EN)-HowTo---All-important-thing-you-should-know)<br>
+<br>
+#### Common issues
+[(EN) Common Issues | TFT Upload](https://github.com/Blackymas/NSPanel_HA_Blueprint/wiki/(EN)-Common-Issues-TFT-Upload)<br>
+[(EN) Common Issues | Stuck on Initializing](https://github.com/Blackymas/NSPanel_HA_Blueprint/wiki/(EN)-Common-Issues-Stuck-on-Initializing)<br>
+[(EN) Common Issues | AccuWeather Setup & Blank weather pages](https://github.com/Blackymas/NSPanel_HA_Blueprint/wiki/(EN)-Common-Issues-AccuWeather-Setup--&--Blank-weather-pages)<br>
+<br>
 
-[(EN) First Steps | Installation and Setup](https://github.com/Blackymas/NSPanel_HA_Blueprint/wiki/(EN)-First-Steps---Installation-and-Setup)
+## DE 🇩🇪
+#### Einrichtung
+[(DE) Erste Schritte | Installation und Einrichtung](https://github.com/Blackymas/NSPanel_HA_Blueprint/wiki/(DE)-Erste-Schritte---Installation-und-Einrichtung)<br>
+[(DE) Blueprint | Einrichtung und Erklärung vom Blueprint](https://github.com/Blackymas/NSPanel_HA_Blueprint/wiki/(DE)-Blueprint---Einrichtung-und-Erkl%C3%A4rung-vom-Blueprint)<br>
+[(DE) HowTo | Alle wichtigen Dinge die man wissen sollte](https://github.com/Blackymas/NSPanel_HA_Blueprint/wiki/(DE)-HowTo---Alle-wichtigen-Dinge-die-man-wissen-sollte)<br>
+<br>
+#### Häufige Probleme
+tft<br>
+Initializing
 
-[(EN) Blueprint | Setup and explanation of the Blueprint](https://github.com/Blackymas/NSPanel_HA_Blueprint/wiki/(EN)-Blueprint---Setup-and-Description-of-the-Blueprint)
-
-[(EN) HowTo | All important things you should know](https://github.com/Blackymas/NSPanel_HA_Blueprint/wiki/(EN)-HowTo---All-important-thing-you-should-know)
 
