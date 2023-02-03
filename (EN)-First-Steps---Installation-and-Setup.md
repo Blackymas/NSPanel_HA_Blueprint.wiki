@@ -129,7 +129,7 @@ packages:
 &nbsp;  
 &nbsp; 
 ##  2. Version "nspanel-lovelace-ui" by joBr99 was previously installed
-See [(EN) Common Issues | TFT Upload When nspanel lovelace ui has been installed](https://github.com/Blackymas/NSPanel_HA_Blueprint/wiki/(EN)-Common-Issues-%7C-TFT-Upload-When-nspanel-lovelace-ui-has-been-installed)
+See [(EN) Common Issues | TFT Upload When nspanel lovelace ui has been installed](https://github.com/Blackymas/NSPanel_HA_Blueprint/wiki/(EN)-Common-Issues-TFT-Upload-When-nspanel-lovelace-ui-has-been-installed)
 
 &nbsp;  
 &nbsp;  
