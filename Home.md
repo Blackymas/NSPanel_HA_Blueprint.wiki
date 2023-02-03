@@ -42,8 +42,7 @@ EN - **_[HOW TO Setup](https://www.youtube.com/watch?v=jpSTA_ILB8g) - Mark Watt 
 [(DE) Blueprint | Einrichtung und Erklärung vom Blueprint](https://github.com/Blackymas/NSPanel_HA_Blueprint/wiki/(DE)-Blueprint---Einrichtung-und-Erkl%C3%A4rung-vom-Blueprint)<br>
 [(DE) HowTo | Alle wichtigen Dinge die man wissen sollte](https://github.com/Blackymas/NSPanel_HA_Blueprint/wiki/(DE)-HowTo---Alle-wichtigen-Dinge-die-man-wissen-sollte)<br>
 <br>
-#### Häufige Probleme
-tft<br>
-Initializing
-
-
+#### Typische Probleme
+[(DE) Typische Probleme| TFT Upload](https://github.com/Blackymas/NSPanel_HA_Blueprint/wiki/(DE)-Typische-Probleme-TFT-Upload)<br>
+[(DE) Typische Probleme | Stopp bei der Initialisierung](https://github.com/Blackymas/NSPanel_HA_Blueprint/wiki/(DE)-Typische-Probleme-stopp-bei-der-initialisierung)<br>
+[(DE) Typische Probleme | AccuWeather Setup & Leere Wetter Seiten](https://github.com/Blackymas/NSPanel_HA_Blueprint/wiki/(DE)-Typische-Probleme-AccuWeather-Setup--&--Leere-wetter-seiten)<br>
