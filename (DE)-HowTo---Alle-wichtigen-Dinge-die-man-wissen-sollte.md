@@ -106,9 +106,23 @@ use_blueprint:
 
 ## 3. Update ESPHome
 
-Zum ESPHome Update auf die ESPHome Integration gehen. Dort auf "Update All":![ESPHome Update0](./(DE)-HowTo---Alle-wichtigen-Dinge-die-man-wissen-sollte.assets/ESPHome Update0.PNG)
+Zum ESPHome Update auf die ESPHome Integration gehen. 
 
-Der Update Vorgang kann ein paar Minuten in Anspruch nehmen.![ESPHome Update](./(DE)-HowTo---Alle-wichtigen-Dinge-die-man-wissen-sollte.assets/ESPHome Update.PNG)
+Dann die Konfiguration validieren:
+
+![image-20230203111717731](./(DE)-HowTo---Alle-wichtigen-Dinge-die-man-wissen-sollte.assets/image-20230203111717731.png)
+
+Wenn die Validierung durchgelaufen ist, erscheint ein grünes Checkmark im oberen Bereich des Fensters. Danach auf "Install" klicken:
+
+![image-20230203111838285](./(DE)-HowTo---Alle-wichtigen-Dinge-die-man-wissen-sollte.assets/image-20230203111838285.png)
+
+Ein neues Fenster öffnet sich, hier die gewünschte Verbindung zum Panel auswählen:
+
+![image-20230203111919475](./(DE)-HowTo---Alle-wichtigen-Dinge-die-man-wissen-sollte.assets/image-20230203111919475.png)
+
+Danach startet der Installationsvorgang. Dies kann ein paar Minuten in Anspruch nehmen:
+
+![image-20230203112632305](./(DE)-HowTo---Alle-wichtigen-Dinge-die-man-wissen-sollte.assets/image-20230203112632305.png)
 
 ------
 
