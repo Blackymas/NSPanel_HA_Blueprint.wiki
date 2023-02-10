@@ -149,14 +149,14 @@ Zum Einfügen des ausgewählten Icons auf das "U" des Icons klicken und in das j
 
 ***
 
-![image-20230210082420725](./(DE)-Blueprint---Einrichtung-und-Erklärung-vom-Blueprint.assets/image-20230210082420725.png)
+![image-20230210082420725](./assets/image-20230210082420725.png)
 
-![image-20230210082450296](./(DE)-Blueprint---Einrichtung-und-Erklärung-vom-Blueprint.assets/image-20230210082450296.png)
+![image-20230210082450296](./assets/image-20230210082450296.png)
 
-![image-20230210082520575](./(DE)-Blueprint---Einrichtung-und-Erklärung-vom-Blueprint.assets/image-20230210082520575.png)
+![image-20230210082520575](./assets/image-20230210082520575.png)
 
-![image-20230210082614749](./(DE)-Blueprint---Einrichtung-und-Erklärung-vom-Blueprint.assets/image-20230210082614749.png)
+![image-20230210082614749](./assets/image-20230210082614749.png)
 
 ...
 
-![image-20230210082638657](./(DE)-Blueprint---Einrichtung-und-Erklärung-vom-Blueprint.assets/image-20230210082638657.png)
+![image-20230210082638657](./assets/image-20230210082638657.png)
