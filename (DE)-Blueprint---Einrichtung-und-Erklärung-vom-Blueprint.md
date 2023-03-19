@@ -3,6 +3,16 @@ Dieser Artikel befasst sich mit den Einstellungen in der Blueprint Automatisieru
 Die Blueprint Automation ist das zentrale Konfigurationselement dieser Lösung für das NSPanel.&nbsp;
 Im Prinzip ist die Einrichtung der Automatisierung selbsterklärend. Nachfolgend werden die einzelnen Elemente des Blueprints beschrieben.
 
+
+Es ist möglich, sowohl die Farbe der Labels als auch der Icons für die meisten Elemente auf den einzelnen Screens zu verändern.
+
+Standard für die Farbe ist "65535". Der gewünschten Nextion Farbcode kann unter ```https://nodtem66.github.io/nextion-hmi-color-convert/index.html herausgesucht werden.```
+
+Die Icons unter folgendem Link können verwendet werden: 
+```https://htmlpreview.github.io/?https://github.com/jobr99/Generate-HASP-Fonts/blob/master/cheatsheet.html```
+
+Es wird der Übersichtlichkeit halber in der folgenden Dokumentation nicht gesondert auf die Menüeinträge "Icon Color" und "Label Color" eingegangen.
+
 &nbsp;   
 # Parameter
 ### ESPhome Node Name 
@@ -11,17 +21,13 @@ Bezieht sich auf den ESPhome-Gerätenamen. **Zulässig sind die Zeichen "__",a-z
 ### Language for NSPanel 
 Über das Dropdown Menü kann die Sprache ausgewählt werden. Unterstützt werden derzeit 26 Sprachen.
 
-### Nextion TFT File Folder
-Kann freigelassen werden. Wird aber benötigt, wenn eine eigene TFT Konfiguration verwendet werden soll.
-
 ### Delay to avoid synchronization problems
-Es kann bei schlechtem WLAN Signal vorkommen, dass Menüs nicht komplett geladen werden. Sollte dies vorkommen, kann hier ein Delay in 5ms Schritten eingestellt werden, um dies zu kompensieren.
 
-### Synchronization of all all values (Optional)
-Light und Cover Seiten (Werte) werden kontinuierlich upgedatet (kann zu Flackern führen).
+Es kann bei schlechtem WLAN Signal vorkommen, dass Menüs nicht komplett geladen werden. Sollte dies vorkommen, kann hier ein Delay in ms Schritten eingestellt werden, um dies zu kompensieren.
 
-### Synchronization of all all Sliders (Optional)
-Light und Cover Seiten (Position der Cover) werden kontinuierlich upgedatet (kann zu Flackern führen).
+
+
+## Weather and Temperature
 
 ### Weather Integration
 Auswahl zwischen der HA Weather Integration oder dem genaueren Accuweather.
@@ -32,63 +38,93 @@ Dropdown Menü zur Auswahl der zu verwendenden Weather Entität. Beispiel: Wenn 
 ### Outdoor Temperature Sensor (Optional)
 Optional kann hier der Wert eines Aussentemperatur Sensor verwendet werden. Falls kein separater Sensor verwendet wird, wird der Wert der Wetter-Integration verwendet.
 
+### Outdoor Temperature Sensor - LABEL COLOR (Optional)
+
+Hier kann die Farbe der Beschriftung des Labels geändert werden. Siehe Link oben im Artikel.
+
 ### Indoor Temperature Sensor (Optional)
 
 Optional kann hier der Wert eines InnentemperaturSensor verwendet werden. Wird das Feld leer gelassen, wird der Temperatursensor des NSPanels verwendet. Zusätzlich ist unter HA Devices eine Temperaturkorrektur für den NSPanel-Sensor möglich. 
 
-### Humidity Sensor (Optional)
-Optionaler Innen-Feuchte Sensor.
 
-### Hot Water Temperatur Sensor (Optional)
-Optionaler Heiß Wasser Sensor.
 
-### Hot Water Charge (Optional)
-Optionaler Schalter um bspw. einen Boiler an- bzw. aus zu schalten.
+## Sensor Home Page
 
-### Top 04 Flame
-Zeigt ein Flammen-Symbol auf dem Home Screen an, bspw. wenn eine Therme angeschaltet (On) ist.
+#### Sensor 01-03 - Entity (Optional)
+
+Bis zu drei Sensoren können auf dem Home Screen dargestellt werden. Hierzu die HA Entität auswählen.
+
+
+
+## Chips
+
+#### Chip 01-07 - Entity (Optional)
+
+Zur Darstellung von HA Entities auf dem Home Screen. Kann verwendet werden um bspw. den Status eines bestimmten Schalters auf dem NSPanel darzustellen. 
+
+
+
+## Climate
 
 ### Climate to Control (Optional)
+
 Wenn eine Climate Integration gesteuert werden soll, muss diese hier eingegeben werden. Erreichbar ist diese dann über die Temperatur auf dem Home Screen des NSPanels.
 
 ### Climate Control optimistic Mode (Optional)
+
 Abhängig von der Klima Steuerung, kann für ein besseres Ansprechverhalten der Optimistic Mode verwendet werden. Die vorgenommenen Änderungen werden erst bei verlassen des Screens auf das Device übertragen.
 
-### Activate QR Code (Optional)
+### Hot Water Charge Button (Optional)
+
+Optionaler Schalter um bspw. einen Boiler an- bzw. aus zu schalten.
+
+
+
+## QR Code
+
+#### Activate QR Code - TRUE/FALSE (Optional)
 
 Aktiviert die QR Code Page sowie den Button auf dem Home Screen.
 
-### Name "QR Code Page" (Optional)
-
-Bezeichnung des QR Screens, wenn diese aufgerufen wird.
-
-### QR Code content (Optional)
+#### QR Code content - VALUE (optional)
 
 String, der als QR Code dargestellt werden soll. Dies kann ein Text sein, eine URL oder beispielsweise auch für einen vereinfachten Login ins WiFi verwendet werden (hier einfach SSID und Password ersetzen sowie entweder "WPA" oder "WEP" verwenden):
 
 ```WIFI:S:SSID;T:WPA/WEP;P:PASSWORD;;``` 
 
-### Left Button (Optional)
-Hier kann die Entitiy ausgewählt werden, welche mit dem linken Hardware Button geschaltet werden soll.
 
-### Name Left Button (Optional)
-Text auf dem Screen über dem linken Hardware Button (Home Screen)
 
-### Activate Relay 1 local Fallback (Optional)
+## Hardware Buttons
+
+#### Delay for HW-Buttons hold in seconds - VALUE
+
+Einstellung, wie lange ein Button gedrückt bleiben muss, um einen "hold" zu erkennen. Default: 1 Sekunde.
+
+### Activate Relay x local Fallback (Optional)
 
 Normalerweise werden die internen Relays über HA getriggert. Ist dieser Menüpunkt aktiviert, so wird das Relay 1 bei betätigen des Linken Hardware Buttons geschaltet, sollte HA offline sein.
 
-### Right Button (Optional)
-Hier kann die Entitiy ausgewählt werden, welche mit dem rechten Hardware Button geschaltet werden soll.
+### Left/Right Hardware Button - Entity (Optional)
 
-### Name "Right Button" (Optional)
-Text auf dem Screen über dem rechten Hardware Button (Home Screen)
+Hier kann die Entitiy ausgewählt werden, welche mit dem linken Hardware Button geschaltet werden soll.
 
-###  Activate Relay 2 local Fallback (Optional)
+### Left/Right Hardware Button Name - Label (Optional)
 
-Normalerweise werden die internen Relays über HA getriggert. Ist dieser Menüpunkt aktiviert, so wird das Relay 2 bei betätigen des Linken Hardware Buttons geschaltet, sollte HA offline sein.
+Text auf dem Screen über dem linken Hardware Button (Home Screen)
 
-### Name Button Page 1- 4
+#### Left/Right Hardware Button hold assignment - VALUE (optional)
+
+Auswahl, welche Action passieren soll, wenn der Button länger gedrückt bleibt.
+
+#### Left/Right Hardware Button custom hold action - VALUE (Optional)
+
+Auswahl der zu startenden Action beim Halten des Buttons.
+
+
+
+## Button Page 01-04
+
+### Button Page 01-04 name - LABEL (Optional)
 Text auf den jeweiligen Button Screens.
 
 ### Buttons 01 - 32 (Optional)
@@ -115,14 +151,23 @@ Es können folgende Entitäten hinterlegt werden:
 - Script
 - Binary Sensor
 - Fan
+- Climate
 
 Wenn der jeweilige Button gedrückt wird, wird automatisch die korrespondierende Seite aufgerufen, bspw. bei Cover die Coversteuerung etc.
 Für jeden Button kann optional ein eigener Name angegeben werden.
 Alle Buttons bieten die Möglichkeit, die Ausführung der Aktion optional bestätigen zu lassen. Dies kann separat für jeden Button über *"Confirm execution of the button press"* aktiviert bzw. deaktiviert werden.
 
-### Activate Entity Pages (Optional)
+
+
+## Entity Page 01-04
+
+### Activate Entity Page - TRUE/FALSE (Optional)
 
 Hiermit können die Entity Pages auf dem Home Screen aktiviert werden. Diese können verwendet werden, um bspw. Werte oder Status von Entitäten auf den einzelnen Pages darzustellen.
+
+#### Entity Page 01-04 name - LABEL (Optional)
+
+Text auf den jeweiligen Entity Screens.
 
 ### Entity 01 - 32 (Optional)
 
@@ -144,19 +189,39 @@ Zum Einfügen des ausgewählten Icons auf das "U" des Icons klicken und in das j
 
  
 
+## Custom Configuration
+
+### Hot Water Temperatur Sensor (Optional)
+
+Optionaler Heiß Wasser Sensor.
+
+### Top 04 Flame
+
+Zeigt ein Flammen-Symbol auf dem Home Screen an, bspw. wenn eine Therme angeschaltet (On) ist.
+
+### Nextion TFT File Folder
+
+Kann freigelassen werden. Wird aber benötigt, wenn eine eigene TFT Konfiguration verwendet werden soll.
+
+### Synchronization of all all values (Optional)
+
+Light und Cover Seiten (Werte) werden kontinuierlich upgedatet (kann zu Flackern führen).
+
+### Synchronization of all all Sliders (Optional)
+
+Light und Cover Seiten (Position der Cover) werden kontinuierlich upgedatet (kann zu Flackern führen).
+
 
 
 
 ***
 
-![image-20230210082420725](./assets/image-20230210082420725.png)
+Beispiel Screenshots:
 
-![image-20230210082450296](./assets/image-20230210082450296.png)
+![image-20230317162851693](./assets/image-20230317162851693.png)
 
-![image-20230210082520575](./assets/image-20230210082520575.png)
+![image-20230317162944247](./assets/image-20230317162944247.png)
 
-![image-20230210082614749](./assets/image-20230210082614749.png)
+![image-20230317163012105](./assets/image-20230317163012105.png)
 
-...
-
-![image-20230210082638657](./assets/image-20230210082638657.png)
+![image-20230317163035519](./assets/image-20230317163035519.png)
