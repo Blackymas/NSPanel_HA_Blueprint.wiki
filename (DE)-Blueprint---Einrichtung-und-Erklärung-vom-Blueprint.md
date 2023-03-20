@@ -16,9 +16,11 @@ Es wird der Übersichtlichkeit halber in der folgenden Dokumentation nicht geson
 &nbsp;   
 # Parameter
 ### ESPhome Node Name 
+
 Bezieht sich auf den ESPhome-Gerätenamen. **Zulässig sind die Zeichen "__",a-z, 0-9, jedoch keine Sonder- und Leerzeichen**. Dies ist eine Einschränkung seitens HA, da aus dem Device-Name des Blueprints die jeweiligen Entity_IDs generiert werden.
 
 ### Language for NSPanel 
+
 Über das Dropdown Menü kann die Sprache ausgewählt werden. Unterstützt werden derzeit 26 Sprachen.
 
 ### Delay to avoid synchronization problems
@@ -30,12 +32,15 @@ Es kann bei schlechtem WLAN Signal vorkommen, dass Menüs nicht komplett geladen
 ## Weather and Temperature
 
 ### Weather Integration
+
 Auswahl zwischen der HA Weather Integration oder dem genaueren Accuweather.
 
 ### Weather entity from HA
+
 Dropdown Menü zur Auswahl der zu verwendenden Weather Entität. Beispiel: Wenn in Punkt 7 "Accuweather" ausgewählt wird, so muss hier die Entität für Accuweather ausgewählt werden.
 
 ### Outdoor Temperature Sensor (Optional)
+
 Optional kann hier der Wert eines Aussentemperatur Sensor verwendet werden. Falls kein separater Sensor verwendet wird, wird der Wert der Wetter-Integration verwendet.
 
 ### Outdoor Temperature Sensor - LABEL COLOR (Optional)
@@ -50,7 +55,7 @@ Optional kann hier der Wert eines InnentemperaturSensor verwendet werden. Wird d
 
 ## Sensor Home Page
 
-#### Sensor 01-03 - Entity (Optional)
+### Sensor 01-03 - Entity (Optional)
 
 Bis zu drei Sensoren können auf dem Home Screen dargestellt werden. Hierzu die HA Entität auswählen.
 
@@ -58,7 +63,7 @@ Bis zu drei Sensoren können auf dem Home Screen dargestellt werden. Hierzu die 
 
 ## Chips
 
-#### Chip 01-07 - Entity (Optional)
+### Chip 01-07 - Entity (Optional)
 
 Zur Darstellung von HA Entities auf dem Home Screen. Kann verwendet werden um bspw. den Status eines bestimmten Schalters auf dem NSPanel darzustellen. 
 
@@ -82,11 +87,11 @@ Optionaler Schalter um bspw. einen Boiler an- bzw. aus zu schalten.
 
 ## QR Code
 
-#### Activate QR Code - TRUE/FALSE (Optional)
+### Activate QR Code - TRUE/FALSE (Optional)
 
 Aktiviert die QR Code Page sowie den Button auf dem Home Screen.
 
-#### QR Code content - VALUE (optional)
+### QR Code content - VALUE (optional)
 
 String, der als QR Code dargestellt werden soll. Dies kann ein Text sein, eine URL oder beispielsweise auch für einen vereinfachten Login ins WiFi verwendet werden (hier einfach SSID und Password ersetzen sowie entweder "WPA" oder "WEP" verwenden):
 
@@ -96,27 +101,27 @@ String, der als QR Code dargestellt werden soll. Dies kann ein Text sein, eine U
 
 ## Hardware Buttons
 
-#### Delay for HW-Buttons hold in seconds - VALUE
+### Delay for HW-Buttons hold in seconds - VALUE
 
 Einstellung, wie lange ein Button gedrückt bleiben muss, um einen "hold" zu erkennen. Default: 1 Sekunde.
 
 ### Activate Relay x local Fallback (Optional)
 
-Normalerweise werden die internen Relays über HA getriggert. Ist dieser Menüpunkt aktiviert, so wird das Relay 1 bei betätigen des Linken Hardware Buttons geschaltet, sollte HA offline sein.
+Normalerweise werden die internen Relays über HA getriggert. Ist dieser Menüpunkt aktiviert, so wird das jeweilige Relays bei betätigen des Linken bzw. Rechten Hardware Buttons geschaltet, sollte HA offline sein.
 
 ### Left/Right Hardware Button - Entity (Optional)
 
-Hier kann die Entitiy ausgewählt werden, welche mit dem linken Hardware Button geschaltet werden soll.
+Hier kann die Entitiy ausgewählt werden, welche mit dem linken/rechten Hardware Button geschaltet werden soll.
 
 ### Left/Right Hardware Button Name - Label (Optional)
 
-Text auf dem Screen über dem linken Hardware Button (Home Screen)
+Text auf dem Screen über dem jeweiligen Hardware Button (Home Screen)
 
-#### Left/Right Hardware Button hold assignment - VALUE (optional)
+### Left/Right Hardware Button hold assignment - VALUE (optional)
 
 Auswahl, welche Action passieren soll, wenn der Button länger gedrückt bleibt.
 
-#### Left/Right Hardware Button custom hold action - VALUE (Optional)
+### Left/Right Hardware Button custom hold action - VALUE (Optional)
 
 Auswahl der zu startenden Action beim Halten des Buttons.
 
@@ -125,6 +130,7 @@ Auswahl der zu startenden Action beim Halten des Buttons.
 ## Button Page 01-04
 
 ### Button Page 01-04 name - LABEL (Optional)
+
 Text auf den jeweiligen Button Screens.
 
 ### Buttons 01 - 32 (Optional)
@@ -165,7 +171,7 @@ Alle Buttons bieten die Möglichkeit, die Ausführung der Aktion optional bestä
 
 Hiermit können die Entity Pages auf dem Home Screen aktiviert werden. Diese können verwendet werden, um bspw. Werte oder Status von Entitäten auf den einzelnen Pages darzustellen.
 
-#### Entity Page 01-04 name - LABEL (Optional)
+### Entity Page 01-04 name - LABEL (Optional)
 
 Text auf den jeweiligen Entity Screens.
 

@@ -96,6 +96,8 @@ use_blueprint:
 
 >Derzeit bietet HA nicht die Möglichkeit, Blueprints direkt über das UI upzudaten. Dies muss manuell bspw. über den File Editor geschehen.
 
+>WICHTIG! Um eine neue Version des NSPanels zu installieren, muss zwingend der Blueprint, ESPHome sowie das TFT upgedatet werden!
+
 1. Letztes Release des Blueprints von Github aus dem Repository laden.
 2. Das existierende YAML File "nspanel_blueprint.yaml" im Folder ***./config/blueprints/automation/Blackymas*** mit der neuen Version ersetzen.
 3. Automationen neu laden oder Home Assistant neu starten.
@@ -105,6 +107,8 @@ use_blueprint:
 ------
 
 ## 3. Update ESPHome
+
+>WICHTIG! Um eine neue Version des NSPanels zu installieren, muss zwingend der Blueprint, ESPHome sowie das TFT upgedatet werden!
 
 Zum ESPHome Update auf die ESPHome Integration gehen. 
 
@@ -127,6 +131,8 @@ Danach startet der Installationsvorgang. Dies kann ein paar Minuten in Anspruch 
 ------
 
 ## 4. Update TFT
+
+>WICHTIG! Um eine neue Version des NSPanels zu installieren, muss zwingend der Blueprint, ESPHome sowie das TFT upgedatet werden!
 
 Das Update des Displays kann über das UI erfolgen:
 

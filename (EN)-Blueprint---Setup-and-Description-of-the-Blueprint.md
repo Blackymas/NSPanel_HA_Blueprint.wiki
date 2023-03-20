@@ -3,36 +3,37 @@ This article covers the settings in the Blueprint Automation.
 The Blueprint Automation is the central configuration element of this solution for the NSPanel.&nbsp;
 In principle, the setup of the automation is self-explanatory. The individual elements of the Blueprint are described below.
 
-&nbsp;   
+It is possible to change both the color of the labels and the icons for most of the elements on each screen.
 
+Default color is "65535". The desired Nextion color code can be found at
+
+``https://nodtem66.github.io/nextion-hmi-color-convert/index.html``
+
+The icons under the following link can be used: 
+``https://htmlpreview.github.io/?https://github.com/jobr99/Generate-HASP-Fonts/blob/master/cheatsheet.html``
+
+For an easier overview, the menu items "Icon Color" and "Label Color" will not be described separately in the following documentation.
+
+&nbsp;   
 # Parameters
 
 ### ESPhome Node Name 
 
 Refers to the ESPhome device name. **Allowed characters are "__",a-z, 0-9, but no special characters or spaces**. This is a restriction on the side of HA, since the respective entity_IDs are generated from the device name of the blueprint.
 
-### Language of NSPanel 
+### Language for NSPanel 
 
 The language can be selected via the drop-down menu. Currently 26 languages are supported.
 
-### Nextion TFT File Folder
-
-Can be left blank. However, it is required if a custom TFT configuration is to be used.
-
-### Delay
+### Delay to avoid synchronization problems
 
 If the WiFi signal is poor, menus may not be loaded completely. If this happens, a delay in 5ms increments can be set here to compensate for this.
 
-### Synchronization of all values (Optional)
 
-Light and cover pages (values) are updated continuously (may cause flickering).
 
-### Synchronization of all all sliders (Optional)
-
-Light and cover pages (cover position) are updated continuously (may cause flickering).
+## Weather and Temperature
 
 ### Weather integration
-
 Choose between HA own weather integration or the more accurate Accuweather.
 
 ### Weather entity from HA
@@ -47,21 +48,24 @@ Optionally, the value of an outdoor temperature sensor can be used here. If no s
 
 An indoor temperature sensor is not necessary. Leave the field empty if you want to use the temperature sensor of the NSPanel. If the value of the sensor needs to be corrected, this can be done via the temperature correction for the NSPanel under HA Devices. 
 
-### Humidity Sensor (Optional)
 
-Optional indoor humidity sensor.
 
-### Hot Water Temperature Sensor (Optional)
+## Sensor Home Page
 
-Optional Hot Water Sensor. 
+#### Sensor 01-03 - Entity (Optional)
 
-### Hot Water Charge (Optional)
+Up to three sensors can be displayed on the home screen. Select the corresponding HA entity.
 
-Optional hot water switch, e.g. for a boiler.
 
-### Top 04 Flame
 
-Displays a flame symbol on the home screen, e.g. when a boiler is switched on.
+## Chips
+
+#### Chip 01-07 - Entity (Optional)
+
+Used to display HA entities on the home screen. For example to display the status of a specific switch on the NSPanel. 
+
+
+## Climate
 
 ### Climate to Control (Optional)
 
@@ -71,13 +75,17 @@ If a Climate Integration is to be controlled, it must be entered here. This can 
 
 Depending on the climate control, the optimistic mode can be used for better response. The changes made are only transferred to the device when the screen is exited.
 
-### Activate QR Code (Optional)
+### Hot Water Charge Button (Optional)
+
+Optional hot water switch, e.g. for a boiler.
+
+
+## QR Code
+
+### Activate QR Code - TRUE/FALSE (Optional)
 
 Activates the QR Code Page and the QR Code Button on the home page 
 
-### Name "QR Code Page" (Optional)
-
-Naming of the QR Code Page, displayed on the top left of the page.
 
 ### QR Code content (Optional)
 
@@ -85,31 +93,39 @@ String, which is shown as a QR Code on the NSPanel. This can be a simple text, a
 
 ```WIFI:S:SSID;T:WPA/WEP;P:PASSWORD;;``` 
 
-### Left Button (Optional)
 
-Left hardware button of the NSPanel.
 
-### Name Left Button (Optional)
+## Hardware Buttons
 
-Text on the screen above the left hardware button (home screen).
+### Delay for HW-Buttons hold in seconds - VALUE
 
-### Activate Relay 1 local Fallback (Optional)
+Setting for how long a button must remain pressed in order to be recognized as a "hold". Default: 1 second.
 
-Normally, the internal relays of the NSPanels are triggered via HA. If the NSPanel loses WiFi connection or HA is down, the left hardware button can then switch relay 1 directly.
+### Activate Relay x local Fallback (Optional)
 
-### Right Button (Optional)
+Normally, the internal relays of the NSPanels are triggered via HA. If the NSPanel loses WiFi connection or HA is down, the hardware button can then switch the corresponding relay directly.
 
-Right Hardware Button of the NSPanel.
+### Left/Right Hardware Button - Entity (Optional)
 
-### Name "Right Button" (Optional)
+The entity that should be switched with the left/right hardware button.
 
-Text on the screen above the right hardware button (home screen).
+### Left/Right Hardware Button Name - Label (Optional)
 
-###  Activate Relay 2 local Fallback (Optional)
+Text on the screen above the corresponding hardware button (home screen).
 
-Normally, the internal relays of the NSPanels are triggered via HA. If the NSPanel loses WiFi connection or HA is down, the right hardware button can then switch relay 2 directly.
+### Left/Right Hardware Button hold assignment - VALUE (optional)
 
-### Name Button Page 1- 4
+Selection of what action should happen when the button is pressed for a longer time.
+
+### Left/Right Hardware Button custom hold action - VALUE (Optional)
+
+Selection of the action to start when holding the button.
+
+
+
+## Button Page 01-04
+
+### Button Page 01-04 name - LABEL (Optional)
 
 Text on the respective button screens.
 
@@ -139,14 +155,23 @@ The following entities can be stored:
  - Script
  - Binary Sensor
  - Fan
+ - Climate
 
 When the respective button is pressed, the corresponding page is automatically opened, e.g. the cover control for covers, etc.
 For each button an own name can be specified optionally.
 All buttons offer the possibility to optionally confirm the execution of the action. This can be activated or deactivated separately for each button via *"Confirm execution of the button press"*.
 
-### Activate Entity Pages (Optional)
+
+
+## Entity Page 01-04
+
+### Activate Entity Page - TRUE/FALSE (Optional)
 
 This option activates the entity pages on the Home Screen. The entity pages can be used for example to display values or statuses of entities on the individual pages.
+
+### Entity Page 01-04 name - LABEL (Optional)
+
+Naming of the corresponding Entity Screens.
 
 ### Entity 01 - 32 (Optional)
 
@@ -167,19 +192,41 @@ The currently implemented symbols can be found here: https://htmlpreview.github.
 
 **To use the icons in the Blueprint you would have to click on the "U" on the website to copy the icon and then paste it in the Blueprint** *(Attention: Only a "strange" character is displayed, but that is correct).*
 
+
+## Custom Configuration
+
+### Hot Water Temperature Sensor (Optional)
+
+Optional Hot Water Sensor. 
+
+### Top 04 Flame
+
+Displays a flame symbol on the home screen, e.g. when a boiler is switched on.
  
+### Nextion TFT File Folder
+
+Can be left blank. However, it is required if a custom TFT configuration is to be used.
+
+### Synchronization of all values (Optional)
+
+Light and cover pages (values) are updated continuously (may cause flickering).
+
+### Synchronization of all all sliders (Optional)
+
+Light and cover pages (cover position) are updated continuously (may cause flickering).
+
+
+
 
 
 ***
 
-![image-20230210082420725](./assets/image-20230210082420725.png)
+Example Screenshots
 
-![image-20230210082450296](./assets/image-20230210082450296.png)
+![image-20230317162851693](./assets/image-20230317162851693.png)
 
-![image-20230210082520575](./assets/image-20230210082520575.png)
+![image-20230317162944247](./assets/image-20230317162944247.png)
 
-![image-20230210082614749](./assets/image-20230210082614749.png)
+![image-20230317163012105](./assets/image-20230317163012105.png)
 
-...
-
-![image-20230210082638657](./assets/image-20230210082638657.png)
+![image-20230317163035519](./assets/image-20230317163035519.png)
