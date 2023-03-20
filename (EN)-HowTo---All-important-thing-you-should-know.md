@@ -248,7 +248,7 @@ coming soon
 Sometimes it can make sense to automatically show a certain side of the display. To do this, the following service can be used:
 
 ```
-service: esphome.nspanel_dev_send_command_printf
+service: esphome.nspanel_send_command_printf
 data:
   cmd: page home
 ```
@@ -265,7 +265,7 @@ The following pages are currently available:
 
 HA can send a RTTTL to the NSPanel, custom melodies are possible. 
 
-The use this function, the following service is called: ***nspanel_dev_play_rtttl*** 
+The use this function, the following service is called: ***nspanel_play_rtttl*** 
 
 You can find many RTTTL strings on the web, the important thing is that they must start with the name and then a colon. 
 
@@ -275,7 +275,7 @@ Here is an example:
 The Simpsons:d=4,o=5,b=160:c.6,e6,f#6,8a6,g.6,e6,c6,8a,8f#,8f#,8f#,2g,8p,8p,8f#,8f#,8f#,8g,a#.,8c6,8c6,8c6,c6
 ```
 
-![212177541-206ed70d-b4e0-436c-9ef5-25e03a816898](./(DE)-HowTo---Alle-wichtigen-Dinge-die-man-wissen-sollte.assets/212177541-206ed70d-b4e0-436c-9ef5-25e03a816898.png)
+![image-20230320222454441](./assets/image-20230320222454441.png)
 
 More information: https://esphome.io/components/rtttl.html#common-beeps
 

@@ -252,7 +252,7 @@ In Arbeit
 Manchmal kann es Sinn machen, automatisch eine bestimmte Seite des Displays anzeigen zu lassen. Um dies zu tun, kann folgender Service genutzt werden:
 
 ```
-service: esphome.nspanel_dev_send_command_printf
+service: esphome.nspanel_send_command_printf
 data:
   cmd: page home
 ```
@@ -269,7 +269,7 @@ Folgende Seiten sind derzeit verfügbar:
 
 HA kann ein RTTTL an das NSPanel schicken, dabei sind eigene Melodien möglich. 
 
-Hierzu wird folgender Service verwendet: ***nspanel_dev_play_rtttl*** 
+Hierzu wird folgender Service verwendet: ***nspanel_play_rtttl*** 
 
 Man findet viele RTTTL-Strings im Web, wichtig ist, dass diese mit dem Namen und dann einem Doppelpunkt beginnen müssen. 
 
@@ -279,7 +279,7 @@ Hier ein Beispiel:
 The Simpsons:d=4,o=5,b=160:c.6,e6,f#6,8a6,g.6,e6,c6,8a,8f#,8f#,8f#,2g,8p,8p,8f#,8f#,8f#,8g,a#.,8c6,8c6,8c6,c6
 ```
 
-![212177541-206ed70d-b4e0-436c-9ef5-25e03a816898](./(DE)-HowTo---Alle-wichtigen-Dinge-die-man-wissen-sollte.assets/212177541-206ed70d-b4e0-436c-9ef5-25e03a816898.png)
+![image-20230320222454441](./assets/image-20230320222454441.png)
 
 Mehr Informationen unter: https://esphome.io/components/rtttl.html#common-beeps
 
