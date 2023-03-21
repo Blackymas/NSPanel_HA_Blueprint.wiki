@@ -257,7 +257,7 @@ For example, to directly display button page 2, "home" must be replaced with "bu
 
 The following pages are currently available:
 
-![automation_1](./(DE)-HowTo---Alle-wichtigen-Dinge-die-man-wissen-sollte.assets/automation_1.png)
+![img](./assets/Bildschirmfoto_2023-03-21_um_00.24.01.png)
 
 ------
 

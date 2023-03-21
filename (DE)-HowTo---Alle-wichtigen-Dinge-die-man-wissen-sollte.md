@@ -261,7 +261,7 @@ Um bspw. direkt die Button Page 2 anzuzeigen, muss "home" durch "buttonpage02" e
 
 Folgende Seiten sind derzeit verfügbar:
 
-![automation_1](./(DE)-HowTo---Alle-wichtigen-Dinge-die-man-wissen-sollte.assets/automation_1.png)
+![img](./assets/Bildschirmfoto_2023-03-21_um_00.24.01.png)
 
 ------
 
