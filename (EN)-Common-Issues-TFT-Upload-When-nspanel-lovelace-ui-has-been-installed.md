@@ -10,7 +10,7 @@
 2. now upload the TFT file _**"nspanel_blank.tft"**_ to the folder _**"www"**_ in Home Assistant
 3. now go to the item _**"Developer tools --> Services"**_ and search there for the services
 &nbsp;  
-_**"ESPHome: DEVICE_NAME_upload_tft"**_  --> (esphome.device_name_upload_tft)
+_**"ESPHome: DEVICE_NAME_upload_tft_url"**_  --> (esphome.device_name_upload_tft)
 4. under URL you have to enter the path to your file _**nspanel_blank.tft**_. This could look like this
 _**"http://IP_HOME_ASSISTANT:8123/local/nspanel_blank.tft"**_
 5. now the TFT file should be played on the NSPanel. It may take a moment until it is ready
