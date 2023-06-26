@@ -51,9 +51,9 @@ c. Press the new button "Exit reparse" and wait for your panel to change it's sc
 d. While the new page is shown (it will be there for just a couple of seconds), press the button "Upload TFT"
 e. You should then see the progress bar in your display and after no more than 20 minutes the new TFT will be displayed
 
-#### 8. Use an older Nextion library for ESPHome
+#### ~~8. Use an older Nextion library for ESPHome~~ - This will fail compiling with ESPHome 2023.6.0 or newer.
 
-If the error persists after trying all the options above, please try ending your ESPHOME with this and then press `Upload TFT` button:
+~~If the error persists after trying all the options above, please try ending your ESPHOME with this and then press `Upload TFT` button:~~
 ```yaml
 substitutions:
 
