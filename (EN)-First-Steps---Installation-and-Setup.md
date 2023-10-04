@@ -88,7 +88,7 @@ packages:
 ##### My customization - Start #####
 ##### My customization - End #####
 ```
-> ⚠️ _**ATTENTION!**_ You can also comment out the path `nextion_update_url: "https://raw.githubusercontent.com/Blackymas/NSPanel_HA_Blueprint/main/nspanel_us.tft" and load the TFT directly from GitHub. But it can happen that there are problems with the upload to the NSPanel. This depends on your internet and Wi-Fi. For more information on this issue, see the issue page on GitHub. It should then look like this:
+> ⚠️ _**ATTENTION!**_ You can also comment out the path `nextion_update_url: "https://raw.githubusercontent.com/Blackymas/NSPanel_HA_Blueprint/main/nspanel_us.tft"` and load the TFT directly from GitHub. But it can happen that there are problems with the upload to the NSPanel. This depends on your internet and Wi-Fi. For more information on this issue, see the issue page on GitHub. It should then look like this:
 
 ```yaml
 #  nextion_update_url: "http://homeassistant.local:8123/local/nspanel_eu.tft" # URL to local tft File
