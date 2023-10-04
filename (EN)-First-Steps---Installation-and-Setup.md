@@ -7,7 +7,7 @@ This section covers the initial configuration. All important steps for installat
 > ### _**ATTENTION! if you have already installed the version "nspanel-lovelace-ui" from joBr99 on your NSPanel, an intermediate step is necessary - otherwise it is not possible to install this or any other version.**_ 
 
 &nbsp;
-> ### _**NOTE! We are not EN native speakers, there may well be errors in translation or sentence structure. If something is wrong or unclear an "Issues" can be opened. If you want to help us, feel free to propose a change directly in GitHub or please get in contact with us.**_ 
+> ### _**NOTE! We are not EN native speakers, there may well be errors in translation or sentence structure. If something is wrong or unclear an "[Issue](https://github.com/Blackymas/NSPanel_HA_Blueprint/issues)" can be opened. If you want to help us, feel free to propose a change directly in GitHub or please get in contact with us.**_ 
 
 &nbsp;  
 &nbsp;  
@@ -162,17 +162,7 @@ packages:
 * There is also the possibility to upload the TFT file _**"nspanel_us.tft "**_ manually. The whole thing can also be combined with a _**"Folder Watcher "**_.
 * additionally we provide the HMI files _**"nspanel_xx.HMI "**_ for the Nextion Editor to customize graphics and programming if needed.
 
-
-
-
-
-
 &nbsp;  
 &nbsp;  
 
 ***
-
-&nbsp;  
-&nbsp;  
-##  4. Step by Step Configuration and setup of ESPHome and Blueprint
-> _**(for all those who are new to ESPhome or have no experience yet)**_
