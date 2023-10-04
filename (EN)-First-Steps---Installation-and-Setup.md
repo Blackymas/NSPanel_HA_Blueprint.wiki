@@ -7,7 +7,7 @@ This section covers the initial configuration. All important steps for installat
 > ### _**ATTENTION! if you have already installed the version "nspanel-lovelace-ui" from joBr99 on your NSPanel, an intermediate step is necessary - otherwise it is not possible to install this or any other version.**_ 
 
 &nbsp;
-> ### _**NOTE! All documentation are written in DE and then translated into EN. Since we are not EN native speakers, there may well be errors in translation or sentence structure. If something is wrong or unclear an "Issues" can be opened. If you want to help us, we are also looking for someone who would like to do the translation from DE to EN.**_ 
+> ### _**NOTE! We are not EN native speakers, there may well be errors in translation or sentence structure. If something is wrong or unclear an "Issues" can be opened. If you want to help us, feel free to propose a change directly in GitHub or please get in contact with us.**_ 
 
 &nbsp;  
 &nbsp;  
