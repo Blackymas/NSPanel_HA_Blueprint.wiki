@@ -14,5 +14,5 @@ _**"ESPHome: DEVICE_NAME_upload_tft"**_  --> (esphome.device_name_upload_tft)
 4. under URL you have to enter the path to your file _**nspanel_blank.tft**_. This could look like this
 _**"http://IP_HOME_ASSISTANT:8123/local/nspanel_blank.tft"**_
 5. now the TFT file should be played on the NSPanel. It may take a moment until it is ready
-6. If everything worked, you should see only a white page on the NSPanel.
+6. If everything worked, you should see only a QR code on the NSPanel.
 7. now you can continue with the setup and configuration of my version. For this see [Short version of the setup of Esphome and Blueprint](https://github.com/Blackymas/NSPanel_HA_Blueprint/wiki/(EN)-First-Steps---Installation-and-Setup#1-short-version-of-the-setup-of-esphome-and-blueprint) 
