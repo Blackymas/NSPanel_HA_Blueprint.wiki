@@ -95,7 +95,7 @@ packages:
   nextion_update_url: "https://raw.githubusercontent.com/Blackymas/NSPanel_HA_Blueprint/main/nspanel_eu.tft"
 ```
 
->  _⚠️ **Attention**_The following TFT files are available and can be replaced in your url accordingly:
+⚠️ The following TFT files are available and can be replaced in your url accordingly:
 - `nspanel_eu.tft` (European layout)
 - `nspanel_us.tft` (US layout)
 - `nspanel_us_land.tft` (US layout - landscape orientation)
