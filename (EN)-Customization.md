@@ -24,7 +24,8 @@ Table of contents:
     - [Scheduled relay](#scheduled-relay)
     - [Scheduled climate](#scheduled-climate)
 
-
+&nbsp;
+&nbsp;
 ## Description
 This project adds lots of functionalities to your NSPanel and we are constantly adding new features based on user's feedback. However, you might have some specific case that are not included on the current implementation or is not a common case for other users.
 
