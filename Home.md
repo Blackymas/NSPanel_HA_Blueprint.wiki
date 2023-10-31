@@ -36,9 +36,9 @@ EN - **_[HOW TO Setup](https://www.youtube.com/watch?v=jpSTA_ILB8g) - Mark Watt 
 [(EN) Common Issues | AccuWeather Setup & Blank weather pages](https://github.com/Blackymas/NSPanel_HA_Blueprint/wiki/(EN)-Common-Issues-AccuWeather-Setup--&--Blank-weather-pages)<br>
 <br>
 #### Advanced settings
-[(EN) Customization](/wiki/(EN)-Customization)<br>
-[(EN) Add-on climate](/wiki/(EN)-Add‐on:-Climate)<br>
-[(EN) Alarm Control Panel](/wiki/(EN)-Alarm-Control-Panel)<br>
+[(EN) Customization](/Blackymas/NSPanel_HA_Blueprint/wiki/(EN)-Customization)<br>
+[(EN) Add-on climate](/Blackymas/NSPanel_HA_Blueprint/wiki/(EN)-Add‐on:-Climate)<br>
+[(EN) Alarm Control Panel](/Blackymas/NSPanel_HA_Blueprint/wiki/(EN)-Alarm-Control-Panel)<br>
 <br>
 
 ## DE 🇩🇪
