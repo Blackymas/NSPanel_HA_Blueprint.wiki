@@ -25,6 +25,7 @@ Table of contents:
     - [Scheduled climate](#scheduled-climate)
   - [Framework `esp-idf`](#framework-esp-idf)
   - [Bluetooth proxy](#bluetooth-proxy)
+  - [Logger via UART](#logger-via-uart)
 
 &nbsp;
 &nbsp;
@@ -487,5 +488,15 @@ esp32:
 ```yaml
 # Enable Bluetooth proxy
 bluetooth_proxy:
+```
+
+&nbsp;
+### Logger via UART
+By default, the logging via hardware UART is disable in this project. You can enable it by setting the baud rate accordingly to your interface:
+
+```yaml
+# Enable hardware UART serial logging
+logger:
+  baud_rate: 115200
 ```
 
