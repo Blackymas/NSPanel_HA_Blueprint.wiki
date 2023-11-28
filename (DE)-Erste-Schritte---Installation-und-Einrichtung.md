@@ -87,6 +87,9 @@ packages:
     ref: main
     files: [nspanel_esphome.yaml]
     refresh: 300s
+esp32:
+  framework:
+    type: esp-idf
 
 ##### DO NOT CHANGE ANYTHING! #####
 ```
