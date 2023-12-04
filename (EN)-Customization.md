@@ -72,7 +72,8 @@ packages:
       - nspanel_esphome.yaml # Core package
       # - nspanel_esphome_addon_climate_cool.yaml # activate for local climate (cooling) control
       # - nspanel_esphome_addon_climate_heat.yaml # activate for local climate (heater) control
-    refresh: 300s
+    refresh: 1s
+
 esp32:
   framework:
     type: esp-idf
