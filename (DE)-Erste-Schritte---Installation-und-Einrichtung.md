@@ -86,7 +86,8 @@ packages:
     url: https://github.com/Blackymas/NSPanel_HA_Blueprint
     ref: main
     files: [nspanel_esphome.yaml]
-    refresh: 300s
+    refresh: 1s
+
 esp32:
   framework:
     type: esp-idf
