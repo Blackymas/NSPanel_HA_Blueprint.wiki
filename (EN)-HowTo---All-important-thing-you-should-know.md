@@ -99,16 +99,14 @@ use_blueprint:
 
 ## 2. Update Blueprint
 
->Currently HA does not offer the possibility to update Blueprints directly via the UI. This has to be done manually e.g. via the file editor.
-
 >IMPORTANT: To install a new version of the NSPanel, the Blueprint, ESPHome and the TFT must be updated!
 
-1. Download the latest release of the Blueprint from the Github repository.
-2. Replace the existing YAML file "nspanel_blueprint.yaml" in the folder ***./config/blueprints/automation/Blackymas*** with the new version.
-3. Reload automations or restart Home Assistant.
-4. The new Blueprint is now available. Settings that have already been made are adopted.
-
-![BlueprintUpdate](./(DE)-HowTo---Alle-wichtigen-Dinge-die-man-wissen-sollte.assets/BlueprintUpdate.PNG)
+1. In Home Assistant, go to Settings > Automation & Scenes, select the tab Blueprints and find the blueprint named "NSPanel Configuration"
+2. Click the 3-dot menu and select "Re-import blueprint":<br>![image](https://github.com/Blackymas/NSPanel_HA_Blueprint/assets/94725493/afb433e8-f29c-4b3f-8d6b-16a12b181422)
+3. Click "Re-import" button:<br>![image](https://github.com/Blackymas/NSPanel_HA_Blueprint/assets/94725493/1db36411-e5a4-4cef-bcef-575a08019a67)
+4. Reload automations or restart Home Assistant.
+5. The new Blueprint is now available. Settings that have already been made are adopted.
+6. Please review the blueprint settings (under Automations tab) for new settings available with the new version.
 
 ------
 
