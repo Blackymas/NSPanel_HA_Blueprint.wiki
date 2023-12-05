@@ -17,6 +17,10 @@ See points 2-4 from the [Installation Instructions](https://github.com/Blackymas
 ### HTTP instead of HTTPS
 While HTTPS may work for some users we have seen it cause a number of issues. Change your TFT file hosting and nextion_update_url to use http. 
 
+&nbsp:
+### Remove customizations
+Please try removing any customization you might have added to your panel. Specially `bluetooth_proxy` and `ble_tracker` consumes quite a lot of memory, competing with the uploading TFT engine, which also requires lots of memory from ESP.
+
 &nbsp;
 ### Network issues
 Check there are no issues with your network, bring your NSPanel and router closer together or try rebooting the router.
