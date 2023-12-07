@@ -95,7 +95,7 @@ esp32:
 ```
 ⚠️ The following TFT files are available and can be replaced in your URL accordingly:
 - [`nspanel_eu.tft`](/Blackymas/NSPanel_HA_Blueprint/raw/main/nspanel_eu.tft) (European layout)
-- [`nspanel_us.tft`](/Blackymas/NSPanel_HA_Blueprint/raw/main/nspanel_eu.tft) (US layout)
+- [`nspanel_us.tft` (US layout)](/Blackymas/NSPanel_HA_Blueprint/raw/main/nspanel_us.tft)
 - [`nspanel_us_land.tft`](/Blackymas/NSPanel_HA_Blueprint/raw/main/nspanel_us_land.tft) (US layout - landscape orientation)
 
 
